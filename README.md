@@ -1,6 +1,6 @@
 # Primes: the place the copies leave
 
-James Augustus · ORCID [0009-0002-7286-7730](https://orcid.org/0009-0002-7286-7730) · November 2026 · [doi:10.5281/zenodo.24597090](https://doi.org/10.5281/zenodo.24597090)
+James Augustus · ORCID [0009-0002-7286-7730](https://orcid.org/0009-0002-7286-7730) · November 2026 · version 1.1 · [doi:10.5281/zenodo.24637346](https://doi.org/10.5281/zenodo.24637346)
 
 Primes found directly by folding numbers and counting the carries that spill over. Every prime has an arrow, the path to it is the same rhythm for every prime, a prime is born at its own row with exactly 1, and one formula connects every universe of folding.
 
@@ -38,6 +38,7 @@ Python 3 (numpy for some checks). Each folder can be run on its own:
 |---|---|
 | `programs/proof/genel_kuvvet/genel.py` | exact computation for every odd base and every power (used by the others) |
 | `programs/proof/simge/simge.py A` | the whole-class exact computation for power A (Theorem 23). `birlestir.py A` merges and checks inheritance |
+| `programs/proof/simge/simge_hizli.py A M C` | the same computation, faster (gmpy2) and able to resume from where it stopped; used for a = 6. Checked: at a = 4 all 189 classes are identical to `simge.py` |
 | `programs/proof/genel_kuvvet/genel_sertifika.py A` | polynomial certificates for cubes and fourth powers (needs the class table `sinif_aA.json`) |
 | `programs/proof/pencere_kuvvet/kareler_sertifika.py` | certificates for the arrow of a prime square (Theorem 13) |
 | `programs/proof/genel_formul/kanit_adim.py` | every step of the threshold law (Theorem 24) |
@@ -51,4 +52,4 @@ Programs: MIT License (see `LICENSE`). Copyright (c) 2026 James Augustus.
 
 ## Status
 
-The whole-class computation is complete for a ≤ 5. The sixth power (a = 6) is in the test stage: 85 of 90 parts are done, and its results will be added here when the run ends. The proofs have not yet been read by an independent reader. These results were not found in the sources I read. They may be known. If earlier sources are shown to me, I will be glad to add them.
+The whole-class computation is complete for a ≤ 6. In the sixth power there are 5 218 classes, none unproved, and the inheritance holds in every class (version 1.1, 29 November 2026). The proofs have not yet been read by an independent reader. These results were not found in the sources I read. They may be known. If earlier sources are shown to me, I will be glad to add them.

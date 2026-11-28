@@ -5,8 +5,9 @@ authors:
   - family-names: "Augustus"
     given-names: "James"
     orcid: "https://orcid.org/0009-0002-7286-7730"
-doi: "10.5281/zenodo.24597090"
-date-released: 2026-11-27
+doi: "10.5281/zenodo.24637346"
+version: "1.1"
+date-released: 2026-11-29
 license: MIT
 references:
   - type: article

@@ -4,9 +4,11 @@ Bow Draw ve FactorX ile asalları doğrudan bulmak
 
 James Augustus · ORCID [0009-0002-7286-7730](https://orcid.org/0009-0002-7286-7730)
 
-Kasım 2026 · Tez · [doi:10.5281/zenodo.24597090](https://doi.org/10.5281/zenodo.24597090)
+Kasım 2026 · Tez, sürüm 1.1 · [doi:10.5281/zenodo.24637346](https://doi.org/10.5281/zenodo.24637346)
 
 Bağımsız çalışma. Henüz bağımsız biri tarafından okunmadı.
+
+Sürüm 1.1 (29 Kasım 2026): Teorem 23 ve kalıtım artık her a ≤ 6 kuvveti için kanıtlı (altıncı kuvvette 5 218 sınıf, açıkta kalan yok). Altıncı kuvvette çözümü olmayan sınıflar tam liste olarak verildi (30 sınıf). Sürüm 1.0: 27 Kasım 2026.
 
 | etiket | anlamı |
 |---|---|
@@ -38,7 +40,7 @@ Bu bakışta beni en çok etkileyen üç kişi var. Cristiane de Morais Smith, B
 1. **Ok.** Her asalın tek bir oku vardır ve yeri formülle bellidir (Teorem 1).
 2. **Ritim.** Oka giden yol her tek tabanda aynı vuruşun tekrarıdır (Teorem 2).
 3. **Asallık.** Asalda eldeler tam okta durur. Kopyada ötesine geçer (Teorem 3).
-4. **Kopyanın oku.** Karesiz bir kopyanın oku, en büyük asal çarpanının okudur (Teorem 4). Her kopyanın çözümleri, asal kuvveti çarpanlarının pencerelerinden okunur (Teorem 11). 2'nin kuvvetlerinde pencere 4^(a+1) − 4'te (Teorem 12), 3'ün kuvvetlerinde 4·9^a − 3'te başlar (Teorem 14). Asal karesinin oku p'nin beşinci dereceden bir polinomudur, ilk ve tek çözümdür (Teorem 13). 2'nin ve 3'ün kuvvetlerinde pencerenin sonu, içindeki kopyaların zinciriyle bellidir (Teorem 15). Her tek taban ve her kuvvet için yol tek bir yinelemeden çıkar (Teorem 16). Çözümlerin hepsi tek bir bloktadır ve oradaki yol bir alt kuvvetin yolunun kopyasıdır (Teorem 17). Tek kuvvette çözüm hep vardır, çift kuvvette olmayabilir (Teorem 18). Kuvvet bir artınca her şey iki hane kayar (Teorem 19). Küpün oku 42 sınıflı bir formülle bellidir (Teorem 20). İlk iki katsayı her kuvvette aynıdır (Teorem 21), 3'ün katı tabanlarda bütün formül tek satırdır (Teorem 22), beşinci kuvvete kadar bütün sınıflar, taramanın sınıfın bütünü için yürütülmesiyle kanıtlıdır (Teorem 23).
+4. **Kopyanın oku.** Karesiz bir kopyanın oku, en büyük asal çarpanının okudur (Teorem 4). Her kopyanın çözümleri, asal kuvveti çarpanlarının pencerelerinden okunur (Teorem 11). 2'nin kuvvetlerinde pencere 4^(a+1) − 4'te (Teorem 12), 3'ün kuvvetlerinde 4·9^a − 3'te başlar (Teorem 14). Asal karesinin oku p'nin beşinci dereceden bir polinomudur, ilk ve tek çözümdür (Teorem 13). 2'nin ve 3'ün kuvvetlerinde pencerenin sonu, içindeki kopyaların zinciriyle bellidir (Teorem 15). Her tek taban ve her kuvvet için yol tek bir yinelemeden çıkar (Teorem 16). Çözümlerin hepsi tek bir bloktadır ve oradaki yol bir alt kuvvetin yolunun kopyasıdır (Teorem 17). Tek kuvvette çözüm hep vardır, çift kuvvette olmayabilir (Teorem 18). Kuvvet bir artınca her şey iki hane kayar (Teorem 19). Küpün oku 42 sınıflı bir formülle bellidir (Teorem 20). İlk iki katsayı her kuvvette aynıdır (Teorem 21), 3'ün katı tabanlarda bütün formül tek satırdır (Teorem 22), altıncı kuvvete kadar bütün sınıflar, taramanın sınıfın bütünü için yürütülmesiyle kanıtlıdır (Teorem 23).
 5. **Bir sonraki asal.** Sayma kendine denk gelince yeni asal türer. Kadranlar onu bölmeden verir (Teorem 5 ve 6).
 6. **Başka evrenler.** Kat sayısı bir artınca ortalama elde yarım artar (Teorem 7). Üçe katlamada ok p² dolayına (Teorem 8), dört ve daha çok kata katlamada 3p − 2'ye düşer (Teorem 9).
 7. **Riemann'ın ok dili.** Riemann hipotezinin söylediği, okların düştüğü yerlerle yazılır (Teorem 10).
@@ -282,7 +284,7 @@ Her asalın bir oku vardır. Her asal kuvvetinin yoktur. Durum: ilk iki cümle *
 
 > **Teorem 19 (iki hane).** 0 ≤ z < b² için κ(b²·h + z) = κ(z) + κ(h) + [z > c₂]·t<sub>r</sub>(h), t<sub>r</sub>(h), h'nin sonundaki r hanelerinin sayısıdır. Buradan G<sub>a</sub>(b²·m + z) = b²·G<sub>a−1</sub>(m − 1) + R ve |R| < (2,5·a + 1)·b².
 
-Kuvvet bir artınca yol b² kat büyür ve her şey iki hane kayar. Durum: **KANIT**, elle (Ek G). Bunun ölçülen sonucu (**SAYIM**, 5 ≤ b ≤ 30 001, a ≤ 9): ilk yetişme satırı n₀(b^a) = b²·n₀(b^(a−1)) + Q ve Q, b²'nin küçük bir katıdır (b ≥ 1001'de 2,2·b² ile 2,2·a·b² arasında). Üst üç katsayı her kuvvette aynıdır: n₀(b^a) = b^(2a+1) + (2/3)·b^(2a) + k·b^(2a−1) + …. K, b ≡ 5 (mod 6) iken 5/6, öteki tek tabanlarda 2/3'tür. Sınıf polinomunun üst katsayıları bir önceki kuvvetin polinomundan olduğu gibi gelir. Her kuvvet altına üç yeni katsayı ekler ve sınıfı inceltir. Bu kalıtım a = 2, 3, 4, 5 için bütün sınıflarda kanıtlıdır (Teorem 23). Her a için kanıtı yok.
+Kuvvet bir artınca yol b² kat büyür ve her şey iki hane kayar. Durum: **KANIT**, elle (Ek G). Bunun ölçülen sonucu (**SAYIM**, 5 ≤ b ≤ 30 001, a ≤ 9): ilk yetişme satırı n₀(b^a) = b²·n₀(b^(a−1)) + Q ve Q, b²'nin küçük bir katıdır (b ≥ 1001'de 2,2·b² ile 2,2·a·b² arasında). Üst üç katsayı her kuvvette aynıdır: n₀(b^a) = b^(2a+1) + (2/3)·b^(2a) + k·b^(2a−1) + …. K, b ≡ 5 (mod 6) iken 5/6, öteki tek tabanlarda 2/3'tür. Sınıf polinomunun üst katsayıları bir önceki kuvvetin polinomundan olduğu gibi gelir. Her kuvvet altına üç yeni katsayı ekler ve sınıfı inceltir. Bu kalıtım a = 2, 3, 4, 5, 6 için bütün sınıflarda kanıtlıdır (Teorem 23). Her a için kanıtı yok.
 
 > **Teorem 20 (küpün oku).** b ≡ ±1 (mod 6), b ≥ 5 olsun. N(b) = b⁷ + (2/3)·b⁶ + ((3 + ε)/6)·b⁵ + … satırı b³'ün bir çözümüdür ve bir önceki satırda sayı eksiktir. Katsayılar b'nin 36, 60, 108, 120, 180, 420 ya da 1260'a göre kalanına bağlıdır (42 sınıf, Ek G'deki tablo).
 
@@ -296,7 +298,7 @@ Durum: **KANIT**, bilgisayar destekli (48 polinom sertifikası). N(b) ilk çöz�
 
 Taban ve kuvvet bu formülde birlikte değişkendir. b = 3'te 4·9^a − 3'ü, yani Teorem 14'ü verir. Geçişteki sayı hep aynı haneyle yazılır: baş hane r, sonraki 2a hanenin hepsi (5b − 3)/6. Durum: **KANIT**, elle (Ek G).
 
-> **Teorem 23 (sınıflar).** a = 1, 2, 3, 4, 5 için ilk yetişme satırı, her tek b ≥ 5'te, b'nin sınıfına göre 2a + 1'inci dereceden bir polinomdur. Sınıf sayısı (b ≡ ±1 mod 6) 2, 9, 42, 188, 916 ve modüllerin en küçük ortak katı 6, 180, 7 560, 1 587 600, 2 444 904 000'dür. Küpte Teorem 20'nin N(b)'si bütün tabanlarda ilk çözümdür. Dördüncü kuvvette hiç çözümü olmayan tabanlar tam olarak b ≡ 911 (mod 2520) olanlardır. Her sınıf polinomunun üst katsayıları bir önceki kuvvetin polinomundan gelir.
+> **Teorem 23 (sınıflar).** a = 1, 2, 3, 4, 5, 6 için ilk yetişme satırı, her tek b ≥ 5'te, b'nin sınıfına göre 2a + 1'inci dereceden bir polinomdur. Sınıf sayısı (b ≡ ±1 mod 6) 2, 9, 42, 188, 916, 5217 ve modüllerin en küçük ortak katı 6, 180, 7 560, 1 587 600, 2 444 904 000, 40 047 527 520 000'dür. Küpte Teorem 20'nin N(b)'si bütün tabanlarda ilk çözümdür. Dördüncü kuvvette hiç çözümü olmayan tabanlar tam olarak b ≡ 911 (mod 2520) olanlardır. Altıncı kuvvette bunlar tam olarak 30 sınıftır, modül 180 180 ve 360 360. En küçük taban 1031'dir. Her sınıf polinomunun üst katsayıları bir önceki kuvvetin polinomundan gelir.
 
 Kanıt, kesin hesabın tek bir taban yerine bütün bir sınıf için yürütülmesidir: b = M·t + c yazılır, t simge olarak tutulur ve her karşılaştırma her t ≥ t₀ için kanıtlanır. Bir hane sınıfta polinom değilse sınıf bölünür. Sınıflar aranmaz. Hesap onları kendisi üretir. Eşiğin altındaki tabanlar tek tek hesaplanır. Formüle uymayan birkaç küçük taban Ek G'deki tablodadır. Durum: **KANIT**, bilgisayar destekli. Aynı araç a = 1'de makaledeki ok formülünü ve a = 2'de Teorem 13'ün tablosunu kendisi üretir.
 
@@ -486,7 +488,7 @@ Bu tez yalnız asalların karakteristiğini anlatır: her asal kendi okunda duru
 
 Açık kalanlar:
 
-1. Katsayıların bir önceki kuvvetten gelişinin her kuvvet için kanıtı (b ≡ ±1 mod 6). Altıncı ve daha yüksek çift kuvvetlerde çözümsüz sınıfların tam listesi. Sınıf modüllerinin büyüme kuralı.
+1. Katsayıların bir önceki kuvvetten gelişinin her kuvvet için kanıtı (b ≡ ±1 mod 6). Sekizinci ve daha yüksek çift kuvvetlerde çözümsüz sınıfların tam listesi (altıncı kuvvet tamam: 30 sınıf, Teorem 23). Sınıf modüllerinin büyüme kuralı.
 2. 2^p − 1 evrenindeki eşik formülünün bütün k için kanıtı.
 3. Çift kopya tabanlarda (4, 6, 8, …) okun tekliğinin elle kanıtı.
 4. Elde yarımından sapma yarımına bu dilde bir yol olup olmadığı.
@@ -1399,7 +1401,7 @@ Yani b^a'nın penceresi, b^(a−1)'in yolunun (3/2)(b^(2a) − 1) yüksekliğind
 
 (iii) Sınıftaki ilk yetişme satırı N(b), b'nin dokuzuncu dereceden bir polinomudur, Δ<sub>4</sub>(N − 1) = −1 ve Δ<sub>4</sub>(N) = 4 olduğu polinom sertifikasıyla, sınıftaki her b için kanıtlıdır (bilgisayar destekli; `genel_sertifika.py`). 911⁴'ün başka çözümü olmadığı kesin hesapladır: Teorem 17'nin aralığındaki bütün satırlar blok aralıklarıyla elendi (`genel.py`) ve geçişin çevresi bağımsız bir kapalı toplamla ayrıca sayıldı. ∎
 
-Dördüncü kuvveti çözümsüz olan tabanlar tam bu sınıftır (Teorem 23 (iii)), 30 001'e kadar 12 taban vardır, asal olanları 911, 26 111 ve 28 631'dir. Altıncı kuvvette çözümsüz en küçük taban 1031'dir (asal), 30 001'e kadar yedi taban. Karelerde (Teorem 13) ve 30 001'e kadar sekizinci kuvvetlerde atlama yoktur.
+Dördüncü kuvveti çözümsüz olan tabanlar tam bu sınıftır (Teorem 23 (iii)), 30 001'e kadar 12 taban vardır, asal olanları 911, 26 111 ve 28 631'dir. Altıncı kuvvette çözümsüz en küçük taban 1031'dir (asal), 30 001'e kadar yedi taban. Tam liste 30 sınıftır (Teorem 23). Karelerde (Teorem 13) ve 30 001'e kadar sekizinci kuvvetlerde atlama yoktur.
 
 Her asalın bir oku vardır. Her asal kuvvetinin yoktur.
 
@@ -1423,7 +1425,7 @@ Okunuşu: kuvvet bir artınca yol b² kat büyür ve satırlar iki hane kayar. G
 n₀(b^a) = b^(2a+1) + (2/3)·b^(2a) + ((3 + ε)/6)·b^(2a−1) + … ,   ε = b mod 3.
 ```
 
-**Kalıtım.** (a ≤ 5 için kanıtlı: Teorem 23 (iv).) İlk yetişme satırı, b'nin sınıfına göre, 2a + 1'inci dereceden bir polinomdur. Bu polinomun b^(2a+1), …, b³ katsayıları, bir önceki kuvvetin polinomunun b^(2a−1), …, b katsayılarının aynısıdır. Her kuvvet altına üç yeni katsayı (b², b, 1) ekler ve sınıfı inceltir. Teorem 23'ün kapsadığı her kuvvette bütün sınıflarda böyledir.
+**Kalıtım.** (a ≤ 6 için kanıtlı: Teorem 23 (iv).) İlk yetişme satırı, b'nin sınıfına göre, 2a + 1'inci dereceden bir polinomdur. Bu polinomun b^(2a+1), …, b³ katsayıları, bir önceki kuvvetin polinomunun b^(2a−1), …, b katsayılarının aynısıdır. Her kuvvet altına üç yeni katsayı (b², b, 1) ekler ve sınıfı inceltir. Teorem 23'ün kapsadığı her kuvvette bütün sınıflarda böyledir.
 
 | a | sınıf sayısı (b ≡ ±1 mod 6) | modüller | en küçük ortak kat |
 |---|---|---|---|
@@ -1544,21 +1546,22 @@ Kesin hesap (blok aralıklarıyla tarama) tek bir taban yerine bütün bir sın�
 
 > **Teorem 23 (sınıflar).** Aşağıdakiler her tek b ≥ 5 için doğrudur. Yanında yazılan küçük tabanlar dışında.
 >
-> (i) a = 1, 2, 3, 4, 5'te ilk yetişme satırı, b'nin sınıfına göre, 2a + 1'inci dereceden bir polinomdur. Sınıf sayıları ve modüller tablodadır.
+> (i) a = 1, 2, 3, 4, 5, 6'da ilk yetişme satırı, b'nin sınıfına göre, 2a + 1'inci dereceden bir polinomdur. Sınıf sayıları ve modüller tablodadır.
 >
 > (ii) Küpte Teorem 20'nin N(b)'si ilk yetişme satırıdır, a tek olduğundan ilk çözümdür. Bütün tabanlar için.
 >
 > (iii) Dördüncü kuvvette hiç çözümü olmayan tabanlar tam olarak b ≡ 911 (mod 2520) olanlardır.
 >
-> (iv) Kalıtım: a = 2, 3, 4, 5'te her sınıf polinomunun b^(2a+1), …, b³ katsayıları, bir önceki kuvvetin polinomunun b^(2a−1), …, b katsayılarıdır.
+> (iv) Kalıtım: a = 2, 3, 4, 5, 6'da her sınıf polinomunun b^(2a+1), …, b³ katsayıları, bir önceki kuvvetin polinomunun b^(2a−1), …, b katsayılarıdır.
 
 | a | sınıf (b ≡ ±1 mod 6) | sınıf (b ≡ 3 mod 6) | modüller | en küçük ortak kat | çözümsüz sınıf | formüle uymayan küçük tabanlar |
 |---|---|---|---|---|---|---|
-| 1 | 2 | 1 | 6 | 6 | yok |-|
-| 2 | 9 | 1 | 6, 36, 60 | 180 | yok |-|
+| 1 | 2 | 1 | 6 | 6 | yok | - |
+| 2 | 9 | 1 | 6, 36, 60 | 180 | yok | - |
 | 3 | 42 | 1 | 6, 36, 60, 108, 120, 180, 420, 1260 | 7 560 | yok | 5 |
 | 4 | 188 | 1 | 6, 36, …, 6300 (18 modül) | 1 587 600 | 911 (mod 2520) | 5, 7, 17, 19, 41 |
 | 5 | 916 | 1 | 6, 60, …, 138600 (40 modül) | 2 444 904 000 | yok | 5, 7, 11, 13, 17, 19, 23, 41, 43, 49, 77, 103, 125, 479 |
+| 6 | 5217 | 1 | 6, 60, …, 1247400 (101 modül) | 40 047 527 520 000 | 1031 (mod 180180), 6179 (mod 180180), 18779 (mod 180180), 29699 (mod 180180), 31271 (mod 180180), 36419 (mod 180180), 49859 (mod 180180), 65291 (mod 180180), 67811 (mod 180180), 86399 (mod 180180), 88919 (mod 180180), 89231 (mod 180180), 94379 (mod 180180), 140999 (mod 180180), 145619 (mod 180180), 10151 (mod 360360), 12671 (mod 360360), 27119 (mod 360360), 32159 (mod 360360), 57359 (mod 360360), 100871 (mod 360360), 111959 (mod 360360), 118511 (mod 360360), 185879 (mod 360360), 253079 (mod 360360), 254591 (mod 360360), 263999 (mod 360360), 311039 (mod 360360), 326159 (mod 360360), 356399 (mod 360360) | 5, 7, 11, 13, 17, 19, 23, 41, 43, 49, 53, 77, 85, 103, 109, 125, 139, 185, 293, 307, 311, 401, 479, 509, 617, 907, 1507 |
 
 Durum: **KANIT**, bilgisayar destekli. a = 1'de araç makaledeki ok formülünü, a = 2'de Teorem 13'ün tablosunu, a = 3'te Teorem 20'nin 42 sınıfını kendisi üretti. b ≡ 3 (mod 6) tabanları her kuvvette tek sınıftır ve çıkan polinom Teorem 22'nin formülüdür.
 

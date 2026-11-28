@@ -13,7 +13,8 @@ Her klasörde testin programı (.py) ve programın kendi yazdığı çıktı (*_
                                          iki hane kayma, küp sınıfları, baş terimler
   03_simgesel_siniflar_T23               bütün sınıfın simgesel hesabı, a = 1…6;         Teorem 23
                                          birlesik_a*.txt her kuvvetin birleşik sonucu
-                                         (a = 6 koşuyor)
+                                         (a = 6: 5 218 sınıf, açıkta kalan yok, kalıtım her sınıfta;
+                                          simge_hizli.py ile, aynı yöntem, gmpy2 ve kaldığı yerden devam)
   04_esik_yasasi_T24                     eşik yasası 2a = (m − 1)q + r ve kanıt adımları Teorem 24
   05_kopyanin_oku                        kopyanın oku = en büyük asal çarpanının oku     Bölüm 5
   06_kopya_seritleri                     10⁶'ya kadar 168 şerit, kalan 78 498 asal       Bölüm 1, 8

@@ -1,6 +1,6 @@
 # Asallar: kopyaların bıraktığı yer
 
-James Augustus · ORCID [0009-0002-7286-7730](https://orcid.org/0009-0002-7286-7730) · Kasım 2026 · [doi:10.5281/zenodo.24597090](https://doi.org/10.5281/zenodo.24597090)
+James Augustus · ORCID [0009-0002-7286-7730](https://orcid.org/0009-0002-7286-7730) · Kasım 2026 · version 1.1 · [doi:10.5281/zenodo.24637346](https://doi.org/10.5281/zenodo.24637346)
 
 Asallar, sayıyı katlayıp taşan eldeleri sayarak doğrudan bulunur. Her asalın bir oku vardır, oka giden yol her asalda aynı ritimdir, bir asal kendi satırında tam 1 ile doğar ve bütün katlama evrenlerini tek bir formül bağlar.
 
@@ -34,4 +34,4 @@ Programlar: MIT lisansı ([`../LICENSE`](../LICENSE)). Copyright (c) 2026 James 
 
 ## Durum
 
-Bütün sınıf hesabı a ≤ 5 için tamam. Altıncı kuvvet (a = 6) test aşamasında: 90 parçanın 85'i bitti, sonuçları koşu bitince buraya eklenecek. Kanıtları henüz bağımsız biri okumadı. Bu sonuçları okuduğum kaynaklarda bulamadım. Bilinen sonuçlar olabilir. Daha önceki kaynaklar gösterilirse memnun olurum ve eklerim.
+Bütün sınıf hesabı a ≤ 6 için tamam. Altıncı kuvvette 5 218 sınıf var, hiçbiri açıkta kalmadı ve kalıtım her sınıfta tuttu (sürüm 1.1, 29 Kasım 2026). Kanıtları henüz bağımsız biri okumadı. Bu sonuçları okuduğum kaynaklarda bulamadım. Bilinen sonuçlar olabilir. Daha önceki kaynaklar gösterilirse memnun olurum ve eklerim.

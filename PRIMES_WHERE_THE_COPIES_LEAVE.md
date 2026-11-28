@@ -4,9 +4,11 @@ Finding primes directly with Bow Draw and FactorX
 
 James Augustus · ORCID [0009-0002-7286-7730](https://orcid.org/0009-0002-7286-7730)
 
-November 2026 · Preprint · [doi:10.5281/zenodo.24597090](https://doi.org/10.5281/zenodo.24597090)
+November 2026 · Preprint, version 1.1 · [doi:10.5281/zenodo.24637346](https://doi.org/10.5281/zenodo.24637346)
 
 Independent work. Not yet read by an independent reviewer.
+
+Version 1.1 (29 November 2026): Theorem 23 and the inheritance now hold for every power a ≤ 6 (5 218 classes in the sixth power, none unproved). The classes without a solution in the sixth power are listed completely (30 classes). Version 1.0: 27 November 2026.
 
 | label | meaning |
 |---|---|
@@ -296,7 +298,7 @@ The first two coefficients are 1 and 2/3 in every base and every power. Status: 
 
 The base and the power vary together in this formula. At b = 3 it gives 4·9^a − 3, that is Theorem 14. The number at the crossing is always written with the same digits: the leading digit r, and all of the next 2a digits (5b − 3)/6. Status: **PROOF**, by hand (Appendix G).
 
-> **Theorem 23 (classes).** For a = 1, 2, 3, 4, 5, the first catch-up row, in every odd b ≥ 5, is a polynomial of degree 2a + 1 according to the class of b. The number of classes (b ≡ ±1 mod 6) is 2, 9, 42, 188, 916 and the least common multiple of the moduli is 6, 180, 7 560, 1 587 600, 2 444 904 000. For the cube, the N(b) of Theorem 20 is the first solution in all bases. The bases in which the fourth power has no solution at all are exactly those with b ≡ 911 (mod 2520). The top coefficients of every class polynomial come from the polynomial of the previous power.
+> **Theorem 23 (classes).** For a = 1, 2, 3, 4, 5, 6, the first catch-up row, in every odd b ≥ 5, is a polynomial of degree 2a + 1 according to the class of b. The number of classes (b ≡ ±1 mod 6) is 2, 9, 42, 188, 916, 5217 and the least common multiple of the moduli is 6, 180, 7 560, 1 587 600, 2 444 904 000, 40 047 527 520 000. For the cube, the N(b) of Theorem 20 is the first solution in all bases. The bases in which the fourth power has no solution at all are exactly those with b ≡ 911 (mod 2520). In the sixth power they are exactly 30 classes, modulo 180 180 and 360 360; the smallest base is 1031. The top coefficients of every class polynomial come from the polynomial of the previous power.
 
 The proof is running the exact calculation for a whole class instead of a single base: b = M·t + c is written, t is kept as a symbol, and every comparison is proved for every t ≥ t₀. If a digit is not a polynomial in the class, the class is split. The classes are not searched for: the calculation produces them by itself. The bases below the threshold are computed one by one. The few small bases that do not fit the formula are in the table in Appendix G. Status: **PROOF**, computer-assisted. The same tool produces by itself the arrow formula of the paper at a = 1 and the table of Theorem 13 at a = 2.
 
@@ -486,7 +488,7 @@ This thesis describes only the character of the primes: every prime stops at its
 
 What remains open:
 
-1. A proof for every power of how the coefficients come from the previous power (b ≡ ±1 mod 6). The complete list of classes without solutions at the sixth and higher even powers. The growth rule of the class moduli.
+1. A proof for every power of how the coefficients come from the previous power (b ≡ ±1 mod 6). The complete list of classes without solutions at the eighth and higher even powers (the sixth power is done: 30 classes, Theorem 23). The growth rule of the class moduli.
 2. A proof of the threshold formula in the universe 2^p − 1 for all k.
 3. A proof by hand of the uniqueness of the arrow in even copy bases (4, 6, 8, …).
 4. Whether there is a path in this language from the carry half to the deviation half.
@@ -1397,7 +1399,7 @@ So the window of b^a is the place where the path of b^(a−1) passes through the
 
 (iii) The first catch-up row in the class, N(b), is a polynomial of degree nine in b. That Δ<sub>4</sub>(N − 1) = −1 and Δ<sub>4</sub>(N) = 4 is proved for every b in the class with a polynomial certificate (computer-assisted; `genel_sertifika.py`). That 911⁴ has no other solution is an exact computation: all rows in the range of Theorem 17 were eliminated by block intervals (`genel.py`), and the neighbourhood of the crossing was counted separately with an independent closed sum. ∎
 
-The bases whose fourth power has no solution are exactly this class (Theorem 23 (iii)). Up to 30 001 there are 12 such bases, and the prime ones are 911, 26 111 and 28 631. The smallest base without a solution in the sixth power is 1031 (prime). Up to 30 001 there are seven bases. For squares (Theorem 13) and for eighth powers up to 30 001 there is no jump.
+The bases whose fourth power has no solution are exactly this class (Theorem 23 (iii)). Up to 30 001 there are 12 such bases, and the prime ones are 911, 26 111 and 28 631. The smallest base without a solution in the sixth power is 1031 (prime). Up to 30 001 there are seven bases. The complete list is 30 classes (Theorem 23). For squares (Theorem 13) and for eighth powers up to 30 001 there is no jump.
 
 Every prime has an arrow. Not every prime power has one.
 
@@ -1421,7 +1423,7 @@ How to read it: when the power goes up by one, the path grows b² times and the 
 n₀(b^a) = b^(2a+1) + (2/3)·b^(2a) + ((3 + ε)/6)·b^(2a−1) + … ,   ε = b mod 3.
 ```
 
-**Inheritance.** (Proved for a ≤ 5: Theorem 23 (iv).) The first catch-up row is, according to the class of b, a polynomial of degree 2a + 1. The coefficients of b^(2a+1), …, b³ of this polynomial are the same as the coefficients of b^(2a−1), …, b of the polynomial of the previous power. Each power adds three new coefficients below (b², b, 1) and refines the class. In every power covered by Theorem 23 this is so in all classes.
+**Inheritance.** (Proved for a ≤ 6: Theorem 23 (iv).) The first catch-up row is, according to the class of b, a polynomial of degree 2a + 1. The coefficients of b^(2a+1), …, b³ of this polynomial are the same as the coefficients of b^(2a−1), …, b of the polynomial of the previous power. Each power adds three new coefficients below (b², b, 1) and refines the class. In every power covered by Theorem 23 this is so in all classes.
 
 | a | number of classes (b ≡ ±1 mod 6) | moduli | least common multiple |
 |---|---|---|---|
@@ -1542,13 +1544,13 @@ What comes out, for every class: all numbers where G<sub>a</sub> falls near zero
 
 > **Theorem 23 (classes).** The following hold for every odd b ≥ 5, except for the small bases written beside them.
 >
-> (i) For a = 1, 2, 3, 4, 5 the first catch-up row is, according to the class of b, a polynomial of degree 2a + 1. The numbers of classes and the moduli are in the table.
+> (i) For a = 1, 2, 3, 4, 5, 6 the first catch-up row is, according to the class of b, a polynomial of degree 2a + 1. The numbers of classes and the moduli are in the table.
 >
 > (ii) For the cube, N(b) of Theorem 20 is the first catch-up row. Since a is odd, it is the first solution. For all bases.
 >
 > (iii) The bases with no solution at all in the fourth power are exactly those with b ≡ 911 (mod 2520).
 >
-> (iv) Inheritance: for a = 2, 3, 4, 5 the coefficients of b^(2a+1), …, b³ of every class polynomial are the coefficients of b^(2a−1), …, b of the polynomial of the previous power.
+> (iv) Inheritance: for a = 2, 3, 4, 5, 6 the coefficients of b^(2a+1), …, b³ of every class polynomial are the coefficients of b^(2a−1), …, b of the polynomial of the previous power.
 
 | a | classes (b ≡ ±1 mod 6) | classes (b ≡ 3 mod 6) | moduli | least common multiple | class without solution | small bases that do not fit the formula |
 |---|---|---|---|---|---|---|
@@ -1557,6 +1559,7 @@ What comes out, for every class: all numbers where G<sub>a</sub> falls near zero
 | 3 | 42 | 1 | 6, 36, 60, 108, 120, 180, 420, 1260 | 7 560 | none | 5 |
 | 4 | 188 | 1 | 6, 36, …, 6300 (18 moduli) | 1 587 600 | 911 (mod 2520) | 5, 7, 17, 19, 41 |
 | 5 | 916 | 1 | 6, 60, …, 138600 (40 moduli) | 2 444 904 000 | none | 5, 7, 11, 13, 17, 19, 23, 41, 43, 49, 77, 103, 125, 479 |
+| 6 | 5217 | 1 | 6, 60, …, 1247400 (101 moduli) | 40 047 527 520 000 | 30 classes (mod 180180 and 360360), smallest 1031 | 5, 7, 11, 13, 17, 19, 23, 41, 43, 49, 53, 77, 85, 103, 109, 125, 139, 185, 293, 307, 311, 401, 479, 509, 617, 907, 1507 |
 
 Status: **PROOF**, computer-assisted. For a = 1 the tool produced the arrow formula of the paper by itself, for a = 2 the table of Theorem 13, and for a = 3 the 42 classes of Theorem 20. The bases b ≡ 3 (mod 6) form a single class in every power, and the polynomial that comes out is the formula of Theorem 22.
 
