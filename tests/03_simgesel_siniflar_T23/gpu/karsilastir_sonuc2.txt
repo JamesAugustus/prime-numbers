@@ -1,0 +1,6 @@
+KART (doğrudan sayım) ile iki bağımsız yolun karşılaştırması; program karsilastir.py
+kartın saydığı (b, a) çifti: 53  (a = 2: 43, a = 3: 6, a = 4: 3, a = 5: 1)
+genel.py ile n₀, Δ(n₀), çözüm sayısı, ilk ve son çözüm aynı olmayan: yok
+simgesel sınıf tablosu a = 2: 43 tabanın 43'ünde n₀ ve Δ(n₀) aynı; uymayan []
+simgesel sınıf tablosu a = 3: 6 tabanın 6'ünde n₀ ve Δ(n₀) aynı; uymayan []
+simgesel sınıf tablosu a = 4: 3 tabanın 1'ünde n₀ ve Δ(n₀) aynı; uymayan [17, 19]

@@ -1,0 +1,12 @@
+SİMGESEL KESİN HESAP, a = 1 (program simge.py). Başlangıç sınıfları [(6, 1), (6, 3), (6, 5)].
+sınıf: 3 (birleştirmeden önce 4); bölünme 1; kanıtlanamayan 0; süre 0 s
+modüller: [6]; en küçük ortak kat 6
+atlama sınıfları (Δ(n₀) = a): []
+hiç çözümü olmayan sınıflar: []
+düz yol sınıfı: 0
+t < t0 tabanlarından kesin hesaba uymayan: []
+kanıtlanamayanlar: []
+
+  b ≡         1 (mod         6):  n₀ = 1  2/3  2/3  -7/3   Δ(n₀) = 0   çözüm 1      b ≥ 73
+  b ≡         3 (mod         6):  n₀ = 1  2/3  2/3  -2   Δ(n₀) = 0   çözüm 1      b ≥ 15
+  b ≡         5 (mod         6):  n₀ = 1  2/3  5/6  -11/6   Δ(n₀) = 0   çözüm 1      b ≥ 35

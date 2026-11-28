@@ -1,0 +1,13 @@
+EK TESTLER (Mac): simgesel sonuçların bağımsız kesin hesapla karşılaştırılması; program ek_test.py
+C  a = 3: 99998 tabanda n₀, Δ(n₀) ve çözüm sayısı sınıf tablosuyla aynı; n₀ uymayan []; yalnız çözüm sayısı uymayan [5]; sınıfı bulunmayan 0   (34 s)
+C  a = 4: 99994 tabanda n₀, Δ(n₀) ve çözüm sayısı sınıf tablosuyla aynı; n₀ uymayan [5, 7, 17, 19]; yalnız çözüm sayısı uymayan [41]; sınıfı bulunmayan 0   (84 s)
+D  a = 6, tek 5 ≤ b ≤ 400 001: atlayan taban 55; çözümsüz taban 55; çözümsüzlerin hepsi atlayan mı: True
+   ilk yirmisi: [1031, 6179, 10151, 12671, 18779, 27119, 29699, 31271, 32159, 36419, 49859, 57359, 65291, 67811, 86399, 88919, 89231, 94379, 100871, 111959]
+   2520'e göre kalan sayısı: 9  [71, 719, 1031, 1079, 1139, 1919, 1979, 2291, 2399]
+   5040'e göre kalan sayısı: 18
+   27720'e göre kalan sayısı: 45
+   55440'e göre kalan sayısı: 55
+   138600'e göre kalan sayısı: 55
+   277200'e göre kalan sayısı: 55
+   360360'e göre kalan sayısı: 45
+   farkların en büyük ortak böleni: 12;  süre 900 s

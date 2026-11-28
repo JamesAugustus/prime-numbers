@@ -1,0 +1,22 @@
+BİRLEŞİK SONUÇ, a = 2 (program birlestir.py)
+sınıf sayısı: 10 (b ≡ ±1 mod 6: 9; b ≡ 3 mod 6: 1); kanıtlanamayan: 0 []
+modüller (3): [6, 36, 60]
+en küçük ortak kat: 180 = 2^2 · 3^2 · 5^1
+en büyük geçerlilik eşiği b0: 539
+atlama sınıfları (Δ(n₀) = a): []
+hiç çözümü olmayan sınıflar: []
+düz yol sınıfları: []
+çözüm sayısı dağılımı (sınıf sayısı): [(1, 9), (2, 1)];  Δ(n₀) dağılımı: [(0, 6), (1, 4)]
+b ≡ 3 (mod 6): tek sınıf mı ve n₀ = b^(2a+1) + (2/3)(b^(2a) + … + b) − 2 mi: True
+kalıtım (b^(2a+1) … b³ katsayıları = bir önceki kuvvetin b^(2a−1) … b katsayıları): 10 sınıfta aynı, 0 sınıfta değil []
+
+b ≡ 1 (mod 6):  1  2/3  2/3  4/3  3/2  -13/6   Δ(n₀) = 0   çözüm 1   b ≥ 151
+b ≡ 3 (mod 6):  1  2/3  2/3  2/3  2/3  -2   Δ(n₀) = 1   çözüm 1   b ≥ 51
+b ≡ 5 (mod 36):  1  2/3  5/6  7/9  7/6  -28/9   Δ(n₀) = 0   çözüm 2   b ≥ 509
+b ≡ 17 (mod 36):  1  2/3  5/6  7/9  11/9  -43/18   Δ(n₀) = 0   çözüm 1   b ≥ 521
+b ≡ 29 (mod 36):  1  2/3  5/6  7/9  25/18  -20/9   Δ(n₀) = 0   çözüm 1   b ≥ 533
+b ≡ 11 (mod 60):  1  2/3  5/6  11/15  2/3  -19/10   Δ(n₀) = 1   çözüm 1   b ≥ 491
+b ≡ 23 (mod 60):  1  2/3  5/6  11/15  49/60  -51/20   Δ(n₀) = 0   çözüm 1   b ≥ 503
+b ≡ 35 (mod 60):  1  2/3  5/6  11/15  11/15  -11/6   Δ(n₀) = 1   çözüm 1   b ≥ 515
+b ≡ 47 (mod 60):  1  2/3  5/6  11/15  43/60  -49/20   Δ(n₀) = 0   çözüm 1   b ≥ 527
+b ≡ 59 (mod 60):  1  2/3  5/6  11/15  4/5  -53/30   Δ(n₀) = 1   çözüm 1   b ≥ 539

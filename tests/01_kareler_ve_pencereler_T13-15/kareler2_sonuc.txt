@@ -1,0 +1,63 @@
+ASAL KARELERİNİN PENCERESİ, p ≤ 700 (Kasım 2026)
+hızlı arama, 6p³ satırlık geniş taramayla (p ≤ 157, 35 asal) aynı mı: evet
+asal sayısı 123; çözüm sayısı dağılımı: {1: 113, 2: 10, 3: 0}; iki çözümlü asallar: [5, 41, 113, 149, 257, 293, 401, 509, 617, 653]
+
+p mod 6 sınıfları (ilk beş asaldan çözülür, kalanlarda sınanır):
+   sınıf  1 (59 asal): α − p⁵ = (2/3)p^4 + (2/3)p^3 + (4/3)p^2 + (3/2)p^1 + (-13/6)p^0   kalan 54 asalın 54'inde tam
+   sınıf  5 (63 asal): α − p⁵ = —   kalan 58 asalın 0'inde tam
+
+p mod 12 sınıfları (ilk beş asaldan çözülür, kalanlarda sınanır):
+   sınıf  1 (27 asal): α − p⁵ = (2/3)p^4 + (2/3)p^3 + (4/3)p^2 + (3/2)p^1 + (-13/6)p^0   kalan 22 asalın 22'inde tam
+   sınıf  5 (31 asal): α − p⁵ = —   kalan 26 asalın 0'inde tam
+   sınıf  7 (32 asal): α − p⁵ = (2/3)p^4 + (2/3)p^3 + (4/3)p^2 + (3/2)p^1 + (-13/6)p^0   kalan 27 asalın 27'inde tam
+   sınıf 11 (32 asal): α − p⁵ = —   kalan 27 asalın 0'inde tam
+
+p mod 18 sınıfları (ilk beş asaldan çözülür, kalanlarda sınanır):
+   sınıf  1 (19 asal): α − p⁵ = (2/3)p^4 + (2/3)p^3 + (4/3)p^2 + (3/2)p^1 + (-13/6)p^0   kalan 14 asalın 14'inde tam
+   sınıf  5 (21 asal): α − p⁵ = —   kalan 16 asalın 0'inde tam
+   sınıf  7 (21 asal): α − p⁵ = (2/3)p^4 + (2/3)p^3 + (4/3)p^2 + (3/2)p^1 + (-13/6)p^0   kalan 16 asalın 16'inde tam
+   sınıf 11 (22 asal): α − p⁵ = —   kalan 17 asalın 0'inde tam
+   sınıf 13 (19 asal): α − p⁵ = (2/3)p^4 + (2/3)p^3 + (4/3)p^2 + (3/2)p^1 + (-13/6)p^0   kalan 14 asalın 14'inde tam
+   sınıf 17 (20 asal): α − p⁵ = —   kalan 15 asalın 0'inde tam
+
+p mod 36 sınıfları (ilk beş asaldan çözülür, kalanlarda sınanır):
+   sınıf  1 (9 asal): α − p⁵ = (2/3)p^4 + (2/3)p^3 + (4/3)p^2 + (3/2)p^1 + (-13/6)p^0   kalan 4 asalın 4'inde tam
+   sınıf  5 (9 asal): α − p⁵ = (2/3)p^4 + (5/6)p^3 + (7/9)p^2 + (7/6)p^1 + (-28/9)p^0   kalan 4 asalın 4'inde tam
+   sınıf  7 (11 asal): α − p⁵ = (2/3)p^4 + (2/3)p^3 + (4/3)p^2 + (3/2)p^1 + (-13/6)p^0   kalan 6 asalın 6'inde tam
+   sınıf 11 (10 asal): α − p⁵ = —   kalan 5 asalın 0'inde tam
+   sınıf 13 (8 asal): α − p⁵ = (2/3)p^4 + (2/3)p^3 + (4/3)p^2 + (3/2)p^1 + (-13/6)p^0   kalan 3 asalın 3'inde tam
+   sınıf 17 (10 asal): α − p⁵ = (2/3)p^4 + (5/6)p^3 + (7/9)p^2 + (11/9)p^1 + (-43/18)p^0   kalan 5 asalın 5'inde tam
+   sınıf 19 (10 asal): α − p⁵ = (2/3)p^4 + (2/3)p^3 + (4/3)p^2 + (3/2)p^1 + (-13/6)p^0   kalan 5 asalın 5'inde tam
+   sınıf 23 (12 asal): α − p⁵ = —   kalan 7 asalın 0'inde tam
+   sınıf 25 (10 asal): α − p⁵ = (2/3)p^4 + (2/3)p^3 + (4/3)p^2 + (3/2)p^1 + (-13/6)p^0   kalan 5 asalın 5'inde tam
+   sınıf 29 (12 asal): α − p⁵ = (2/3)p^4 + (5/6)p^3 + (7/9)p^2 + (25/18)p^1 + (-20/9)p^0   kalan 7 asalın 7'inde tam
+   sınıf 31 (11 asal): α − p⁵ = (2/3)p^4 + (2/3)p^3 + (4/3)p^2 + (3/2)p^1 + (-13/6)p^0   kalan 6 asalın 6'inde tam
+   sınıf 35 (10 asal): α − p⁵ = —   kalan 5 asalın 0'inde tam
+
+p mod 72 sınıfları (ilk beş asaldan çözülür, kalanlarda sınanır):
+   sınıf  1: asal az (3)
+   sınıf  5: asal az (4)
+   sınıf  7: asal az (6)
+   sınıf 11: asal az (6)
+   sınıf 13: asal az (5)
+   sınıf 17: asal az (6)
+   sınıf 19: asal az (5)
+   sınıf 23: asal az (6)
+   sınıf 25: asal az (6)
+   sınıf 29 (7 asal): α − p⁵ = (2/3)p^4 + (5/6)p^3 + (7/9)p^2 + (25/18)p^1 + (-20/9)p^0   kalan 2 asalın 2'inde tam
+   sınıf 31: asal az (4)
+   sınıf 35: asal az (5)
+   sınıf 37: asal az (6)
+   sınıf 41: asal az (5)
+   sınıf 43: asal az (5)
+   sınıf 47: asal az (4)
+   sınıf 49: asal az (3)
+   sınıf 53: asal az (4)
+   sınıf 55: asal az (5)
+   sınıf 59: asal az (6)
+   sınıf 61: asal az (4)
+   sınıf 65: asal az (5)
+   sınıf 67 (7 asal): α − p⁵ = (2/3)p^4 + (2/3)p^3 + (4/3)p^2 + (3/2)p^1 + (-13/6)p^0   kalan 2 asalın 2'inde tam
+   sınıf 71: asal az (5)
+
+süre 11 s

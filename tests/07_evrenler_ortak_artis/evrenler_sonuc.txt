@@ -1,0 +1,59 @@
+m'LİK EVRENLER: SONUÇLAR (26 Kasım 2026). Tahminler TAHMIN.txt, program evrenler.c, süre sınırı 14400 s, 16 iş parçacığı
+
+A  m =  4: asal p < 10^4 (1229 asal), n ≤ p² + 50:  M1–M3'e uyan 1228, bozan 1 — ilk bozan aşağıda (14 s)
+     bozan p = 5: eq 13..24 (2), ilk artı 14, sonra eksi/sıfır 1 (ilk 24)
+A  m =  5: asal p < 10^4 (1229 asal), n ≤ p² + 50:  M1–M3'e uyan 1229, bozan 0 (28 s)
+A  m =  6: asal p < 10^4 (1229 asal), n ≤ p² + 50:  M1–M3'e uyan 1229, bozan 0 (41 s)
+A  m =  7: asal p < 10^4 (1229 asal), n ≤ p² + 50:  M1–M3'e uyan 1229, bozan 0 (55 s)
+A  m =  8: asal p < 10^4 (1229 asal), n ≤ p² + 50:  M1–M3'e uyan 1229, bozan 0 (68 s)
+A  m =  9: asal p < 10^4 (1229 asal), n ≤ p² + 50:  M1–M3'e uyan 1229, bozan 0 (82 s)
+A  m = 10: asal p < 10^4 (1229 asal), n ≤ p² + 50:  M1–M3'e uyan 1229, bozan 0 (95 s)
+A  m = 11: asal p < 10^4 (1229 asal), n ≤ p² + 50:  M1–M3'e uyan 1229, bozan 0 (109 s)
+A  m = 12: asal p < 10^4 (1229 asal), n ≤ p² + 50:  M1–M3'e uyan 1229, bozan 0 (122 s)
+A  m = 13: asal p < 10^4 (1229 asal), n ≤ p² + 50:  M1–M3'e uyan 1229, bozan 0 (135 s)
+A  m = 14: asal p < 10^4 (1229 asal), n ≤ p² + 50:  M1–M3'e uyan 1229, bozan 0 (149 s)
+A  m = 15: asal p < 10^4 (1229 asal), n ≤ p² + 50:  M1–M3'e uyan 1229, bozan 0 (162 s)
+A  m = 16: asal p < 10^4 (1229 asal), n ≤ p² + 50:  M1–M3'e uyan 1229, bozan 0 (175 s)
+A  m = 17: asal p < 10^4 (1229 asal), n ≤ p² + 50:  M1–M3'e uyan 1229, bozan 0 (189 s)
+A' m = 11: asal p < 10^6 (78498 asal), n ≤ 20p:  uyan 78498, bozan 00 (442 s)
+A' m = 13: asal p < 10^6 (78498 asal), n ≤ 20p:  uyan 78498, bozan 00 (694 s)
+A' m = 17: asal p < 10^6 (78498 asal), n ≤ 20p:  uyan 78498, bozan 00 (949 s)
+
+C  m =  3, 2 ≤ b ≤ 10000: asal 1229, okta eşitlik 618 | bileşik 8770, okta eşitlik 4901, ok 4b² içinde düşmeyen 0 (2200 s)
+     eşitlikle düşen bileşik: en küçüğü 4; örnekler 9989 9985 9987 9999 10000 9994 9983 9988
+B  m = 11, 2 ≤ b ≤ 100000: asal 9592, okta eşitlik 9591 | bileşik 90407, okta eşitlik 90344, ok 200b içinde düşmeyen 0 (3111 s)
+     eşitlikle düşen bileşik: en küçüğü 4; örnekler 99997 99985 99987 99993 99986 99998 99995 99983
+B  m = 13, 2 ≤ b ≤ 100000: asal 9592, okta eşitlik 9591 | bileşik 90407, okta eşitlik 90317, ok 200b içinde düşmeyen 0 (4016 s)
+     eşitlikle düşen bileşik: en küçüğü 4; örnekler 99997 99985 99987 99986 99993 99983 99995 99998
+B  m = 17, 2 ≤ b ≤ 100000: asal 9592, okta eşitlik 9591 | bileşik 90407, okta eşitlik 90327, ok 200b içinde düşmeyen 0 (4913 s)
+     eşitlikle düşen bileşik: en küçüğü 4; örnekler 99997 99985 99993 99987 99986 99998 99983 99995
+   m = 3, küçük b: 2:4= 3:13= 4:17= 5:28= 6:13= 7:58+ 8:40+ 9:49= 10:28= 11:130= 12:17= 13:187+ 14:58+ 15:28= 16:83= 17:304= 18:49= 19:388+ 20:28= 21:58+ 22:130= 23:550= 24:40+ 25:192= 26:187+ 27:157= 28:58+ 29:868= 30:28= 31:1006+ 32:173= 33:130= 34:304= 35:58+ 36:49= 37:1423+ 38:388+ 39:187+ 40:40+
+   m = 11, küçük b: 2:4+ 3:7= 4:6= 5:13= 6:7= 7:19= 8:9+ 9:12+ 10:13= 11:31= 12:7= 13:37= 14:19= 15:13= 16:11= 17:49= 18:12+ 19:55= 20:13= 21:19= 22:31= 23:67= 24:9+ 25:23= 26:37= 27:16= 28:19= 29:85= 30:13= 31:91= 32:14= 33:31= 34:49= 35:19= 36:12+ 37:109= 38:55= 39:37= 40:13=
+   (b:n0= → okta eşitlik; b:n0+ → üs n0'da n'yi aşıyor)
+
+D  m = 3: asal 5 ≤ p < 3000 (428 asal), n ≤ p³:  M6 kuralına uyan 428, bozan 00 (5890 s)
+E  m = 3: asal 5 ≤ p < 76005 (7484 asal), n ≤ 2p²:  M6 kuralına uyan 7484, bozan 00 (14819 s)
+
+süre 14819 s
+
+TAHMİNLERLE KARŞILAŞTIRMA (TAHMIN.txt M1–M7; koşu 05:05 – 09:12, 14 819 s, tek koşu, 16 iş parçacığı)
+  M1 okun yeri (m ≥ 4)   TUTTU, bir istisnayla. m = 4 … 17, p < 10⁴: n = 3p − 2. m = 11, 13, 17'de p < 10⁶'daki 78 498 asalın hepsi.
+                         İstisna: m = 4, p = 5 (n = 24'te ikinci bir sıfır). Başka bozan yok.
+  M2 tek yer             TUTTU (aynı istisna). M3 p = 2: TUTTU (m ≥ 4'te eşitlik yok, ilk artı 4).
+  M4 yarı (m ≥ 4)        Ayrıca ölçülmedi; M1'den çıkıyor: ok 3p − 2'de olduğu için ½ sıradan y^(1/2) kalır.
+  M5 asallık (m ≥ 4)     TUTMADI. m = 11'de 90 407 bileşiğin 90 344'ü okta tam eşitlikle düşüyor (13'te 90 317, 17'de 90 327).
+                         2'nin evrenindeki asallık teoreminin karşılığı bu evrenlerde yok.
+  M6 m = 3 kuralı        TUTTU. p < 3000'deki 428 asalda n ≤ p³'e kadar, 5 ≤ p < 76 005'teki 7484 asalda n ≤ 2p²'ye kadar bozan 0.
+  M7 asallık (m = 3)     TUTMADI. 8770 bileşiğin 4901'i okta eşitlikle düşüyor; asalların da yalnız 618 / 1229'u
+                         (p ≡ 1 asallarda eşitlik zaten yok). 3'ün evreninde eşitlik asallığı ayırmıyor.
+
+KÜÇÜK b TABLOSUNDAN OKUNAN (ölçümden sonra, tahmin değil)
+  Bileşiğin oku bir asal çarpanının okuna düşüyor: m = 3'te 6 → 13 (3'ün), 10, 15, 20, 30 → 28 (5'in), 14, 21, 28, 35 → 58 (7'nin);
+  m = 11'de 6 → 7, 10 → 13, 14 → 19, 22 → 31. 2'nin evreninde kanıtlı "bileşiğin oku" sonucunun karşılığı gibi görünüyor;
+  burada yalnız b ≤ 40'ta bakıldı, sayılmadı.
+  Yazım hatası: sonuç satırlarındaki "bozan 00", "bozan 0" demek.
+
+DÜZELTME (27 Kasım 2026, aynı tablodan yeniden okundu)
+  "Bileşiğin oku bir asal çarpanının okuna düşüyor" eksik: bir ASAL KUVVETİ çarpanının okuna düşüyor.
+  m = 3: 12 → 17 (4'ün oku), 24 → 40 ve 40 → 40 (8'in oku), 18, 36 → 49 (9'un oku). m = 11: 18, 36 → 12 (9'un oku), 24 → 9 (8'in oku).
+  Yalnız b ≤ 40'ta bakıldı, sayılmadı. (HARMAN_261126 K-042 ve GENEL_DEGERLENDIRME 3.3 bu satırın eski hâlini taşıyor.)

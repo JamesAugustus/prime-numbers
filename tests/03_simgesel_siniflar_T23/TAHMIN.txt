@@ -1,0 +1,13 @@
+DÖRT AÇIK MADDE: ÖLÇÜMDEN ÖNCE
+Yöntem: kesin hesabı (genel.py: blok aralıklarıyla tarama) tek tek tabanlar için değil, bütün bir sınıf için yürütmek.
+        b = M·t + c, t simge. Her karşılaştırma "her t ≥ t0 için" kanıtlanır (kaydırılmış polinomun katsayıları eksi değil).
+        Bir tam kısım sınıfta polinom değilse sınıf, gereken sayıyla bölünür. t < t0 tabanları tek tek kesin hesapla denetlenir.
+Tahminler:
+  H1  a = 1, 2: araç, makaledeki ok formülünü ve Teorem 13'ün tablosunu kendisi çıkarır (b ≡ 3 mod 6 sınıfı dahil).
+  H2  a = 3: 42 sınıfın hepsinde ilk yetişme satırı tablodaki N(b) çıkar; yani küp formülü bütün tabanlar için ilk çözümdür.
+      b ≡ 3 (mod 6) tabanları için de sınıflar çıkar (sayısını bilmiyorum).
+  H3  a = 4: b ≡ ±1 (mod 6) için 188 sınıf çıkar; çözümsüz tek sınıf b ≡ 911 (mod 2520). b ≡ 3 (mod 6) tabanlarında başka çözümsüz sınıf olabilir; bilmiyorum.
+  H4  a = 5: sınıf sayısı 1000 ile 3000 arasında; modüllerde 11 çarpanı görünür; çözümsüz sınıf yok (a tek).
+  H5  Kalıtım a = 2, 3, 4, 5'te bütün sınıflarda tutar. Emin olmadığım: a = 5'te "düz yol" sınıfları (çözüm sayısı tabanla büyüyen) çıkarsa kalıtım orada bozulabilir.
+  H6  a = 6: çözümsüz sınıflar çıkar (1031'i içeren); tam ağaç bugün bitmeyebilir.
+  H7  Baş terimler (her a, elle): |n₀(b^a) − b^(2a+1) − (2/3)·b^(2a)| ≤ 2·b^(2a−1). Sayımda en büyük oran 2'nin altında çıkar.

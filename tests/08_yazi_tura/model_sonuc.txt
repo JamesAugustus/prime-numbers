@@ -1,0 +1,4 @@
+A) Mertens M(x) = Σ μ(n), en büyük |M(x)|/√x: 0.472
+   yazı-tura (karesiz yerlere eşit olasılıkla ±1), 20 deneme: 1.147 … 2.382
+B) π(x) − li(x), en büyük |π − li|/√x (adım 10): 0.367
+   Cramér modeli (her n olasılık 1/ln n), 10 deneme: 0.324 … 0.872

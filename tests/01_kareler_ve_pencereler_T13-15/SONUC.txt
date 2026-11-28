@@ -1,0 +1,33 @@
+ASAL KUVVETLERİNİN PENCERELERİ: SONUÇ VE TAHMİNLERLE KARŞILAŞTIRMA (Kasım 2026)
+Tahminler TAHMIN.txt (P1 – P6). Kanıt metni: tezin Ek F'si (Teorem 12, 13).
+
+  P1 bakışım                 TUTTU (kanıtlı). φ(m) = φ(2^J − 2 − m); a = 1 … 9'da sayıldı.
+  P2 yarım sınır             TUTTU (kanıtlı). 2·S(x) ≤ k·(x + 1), k ≤ 14.
+  P3 öncesi eksi             TUTTU (kanıtlı). α(2^a) = 4^(a+1) − 4 ve orada E = a·n; a = 2 … 9.
+  P4 iç içe                  TUTTU (kanıtlı). Δ_a(4^(a+1) + n′) = Δ_(a−1)(n′) + 2, çift ve tek satırlar, a = 2 … 8.
+  P5 3'ün kuvvetleri         TUTMADI. α = 4·9^a − 3'te E = a·α değil, a·α + (a − 1) (a = 2 … 6). Yer formülü tutuyor; kanıtı yok.
+  P6 kareler                 KISMEN. Tek çözüm ve beşinci dereceden polinom tuttu; ama sınıflar 6 ya da 12 değil: p ≡ 1 (mod 6) tek formül,
+                             p ≡ 5 (mod 12) için 36'ya, p ≡ 11 (mod 12) için 60'a göre kalan gerekiyor. p ≡ 5 (mod 36) asallarında iki çözüm var.
+
+DOSYALAR
+  pencere2.py, pencere2_sonuc.txt           2'nin kuvvetleri: kanıt adımlarının sayımı, çözüm listeleri
+  kareler.py, kareler_sonuc.txt             p ≤ 157: pencerenin tamamı (6p³ satır)
+  kareler2.py, kareler3.py, *_veri.json     p ≤ 700 ve p ≤ 1600: hızlı arama, sınıf formülleri (249 asal)
+  kareler_sertifika.py (+ _sonuc.txt)       α(p)'de eşitliğin polinom sertifikaları: 11 sınıf, hepsi PASS
+  kareler_sertifika_yan.py (+ _sonuc.txt)   α − 2 … α + 2 satırları: hepsi sabit polinom
+  ../kopya_oku/                             Teorem 11'in sayımı (m ≤ 1000)
+
+AÇIK KALAN
+  (ilk yazımda) Asal karesinde α'nın ilk ve tek çözüm olduğunun kanıtı; 3 ve 5'in kuvvetleri; küpler; pencerelerin sonu ω.
+  Aşağıdaki ek bunların üçünü kapattı; kalan: 5 ve üstü asalların küpleri ve üstü; zincirin son terimi için kapalı biçim.
+
+EK: AÇIK KALANLARIN ÜÇÜ (aynı gün)
+  1. Asal karesi, ilk ve tek çözüm   Lemma 13.1 (elle): G₂(m) = Σ(κ − 2); b⁵'ten önce eksi, üst yarı blokta azalmaz, sonra hep ≥ 1.
+                                     Sertifikalarla birlikte Teorem 13 tam. Denetim: kanit_adimlari.py, tek b = 5 … 29, S1 – S7 hepsi tuttu.
+  2. 3'ün kuvvetleri                 Teorem 14: pencerenin başı 4·9^a − 3, Δ(α) = a − 1. Elle: yarım sınır, tümleyen eşitliği, yansıma formülü
+                                     G_a(3^L + x) = −1 − (a + 1)T + W(T). Denetim: kanit_adimlari.py, a = 1 … 6.
+  3. Pencerelerin sonu               Teorem 15. Tahminler TAHMIN_SON.txt (S1 – S6), altısı da tuttu: pencere_sonu.py, pencere_sonu_sonuc.txt.
+                                     İç içe yapı 3'te de var (kaydırma 4·9^a). Kuyruk: 3'te en küçük değer 2a + 2, n = 9^(a+1) − 1'de.
+                                     Zincir: ω_a = B_a + … + B_(b+1) + L_b(2b − a − 1). 2'de ω = 4^(a+2)/3 + O(a); 3'te ω = 9^(a+1)/2 + O(a).
+                                     Büyük a için: pencere_sonu_zincir.py (a = 60'a kadar, anlık).
+  Kanıtların yazılı hâli: tezin Ek F'si (Bölüm 2.1, 3, 4).

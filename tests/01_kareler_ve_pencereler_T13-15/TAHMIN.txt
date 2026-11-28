@@ -1,0 +1,10 @@
+ASAL KUVVETLERİNİN PENCERELERİ: ÖLÇÜMDEN ÖNCE (Kasım 2026)
+Yazım: s(j) = j'nin ikili yazımındaki 1 sayısı; S(m) = s(1) + … + s(m); J = 2a + 1; φ_J(m) = 2·S(m) − J·m.
+       Δ_a(n) = E(n, 2) − a·n. 2^a'nın n satırındaki sayısı K = ⌊E/a⌋; K < n ⇔ Δ < 0; K = n ⇔ 0 ≤ Δ ≤ a − 1.
+Kâğıt üstünde (makalenin Bölüm 5.5'inden): Δ_a(2m) = φ_J(m);  Δ_a(2m + 1) = (φ_J(m) + φ_J(m + 1) − 1)/2.
+P1 (bakışım)     φ_J(m) = φ_J(2^J − 2 − m), 0 ≤ m ≤ 2^J − 2.
+P2 (yarım sınır) 0 ≤ x < 2^k için S(x) ≤ k·(x + 1)/2.
+P3 (öncesi eksi) 1 ≤ m ≤ 2^J − 3 için φ_J(m) < 0; φ_J(2^J − 2) = 0. Dolayısıyla pencerenin başı α(2^a) = 4^(a+1) − 4 ve orada E = a·n tam.
+P4 (iç içe)      0 ≤ x < 2^J için φ_J(2^J + x) = φ_(J−2)(x) + 2: 2^a'nın penceresi, 2^(a−1)'in yolunun 4^(a+1) kaydırılmış ve 2 yükseltilmiş kopyasını içerir.
+P5 (3'ün kuvvetleri) α(3^a) = 4·9^a − 3'te E(n, 3) = a·n tam eşit (fazlası yok).
+P6 (kareler)     p ≥ 7 asalların karelerinde tek çözüm var ve yeri p'nin beşinci dereceden bir polinomu: p⁵ + (2/3)p⁴ + …; katsayılar p'nin 6'ya (ya da 12'ye) göre sınıfına bağlı.

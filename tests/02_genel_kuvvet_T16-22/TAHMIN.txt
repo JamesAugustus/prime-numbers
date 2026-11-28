@@ -1,0 +1,20 @@
+GENEL KUVVET: HER TEK TABAN, HER a. ÖLÇÜMDEN ÖNCE (Kasım 2026)
+Yazım: b tek taban, r = (b − 1)/2, c_J = (b^J − 1)/2 (J tane r ile yazılan sayı). κ(h) = h + h'deki elde. V(m) = κ(0) + … + κ(m).
+       A_J = J·b^J/2 − (b^J − 1)/(2(b − 1)) (b^J'lik blokta elde toplamı). Δ_a(n) = E(n, b) − a·n.
+       Δ_a(2m) = 2V(m) − 2am;  Δ_a(2m + 1) = V(m) + V(m + 1) − a(2m + 1).  Çözüm: 0 ≤ Δ_a(n) ≤ a − 1.
+Kâğıt üstünde çıkanlar:
+G1 (tek yineleme)   0 ≤ y < b^J ve d bir hane ise
+                    V(d·b^J + y) = d·A_J + [d > r]·(c_J + (d − r − 1)·b^J) + V(y) + ek;   ek = 0 (d < r), max(0, y − c_J) (d = r), y + 1 (d > r).
+                    Bütün yol bu tek satırdan çıkar; a yalnız −a·m olarak girer. Yani p^a'nın yolu, p^a ve p^(a−1) yollarının kaydırılmış kopyalarından örülür.
+G2 (yarım sınır)    0 ≤ x < b^k için 2V(x) ≤ k·(x + 1). Her tek b.
+G3 (öncesi eksi)    Her tek b ≥ 3 ve a ≥ 1: 1 ≤ n ≤ b^(2a+1) − 1 için Δ_a(n) < 0.
+G4 (alt sınır)      k haneli x için 2V(x) ≥ (k − 2)·x + k. Buradan n ≥ 2·b^(2a+1) için Δ_a(n) ≥ 2a + 2.
+G5 (tek blok)       b ≥ 5: bütün çözümler b^(2a+1) − 1 ≤ n < (b + 1)·b^(2a) aralığındadır (baş hanesi r olan bloğun üst yarısı). b = 3'te pencere sonraki bloğa taşar.
+G6 (kayma)          b^(2a) + 1 ≤ n′ ≤ 2·b^(2a) − 2 için Δ_a((b − 1)·b^(2a) + n′) = Δ_(a−1)(n′) − (3/2)·(b^(2a) − 1).
+                    Yani p^a'nın penceresi, p^(a−1)'in yolunun (3/2)(p^(2a) − 1) yüksekliğinden geçtiği yerdir; (p − 1)·p^(2a) kaydırılmış.
+G7 (baş terimler)   b ≥ 7: α(b^a) = b^(2a+1) + (2/3)·b^(2a) + ((3 + ε)/6)·b^(2a−1) + O(b^(2a−2)), ε = b mod 3 (1 ya da 2). Üst üç katsayı her a'da aynı.
+                    Emin olmadığım: üçüncü katsayı. Daha derin beklenti: üstten k'ıncı katsayı, a yeterince büyükse a'ya bağlı değil
+                    (çünkü blok artışı yalnız j − 2a′ farkına bağlı). Yani α(b^(a+1)) ≈ b²·α(b^a): her şey aynı anda iki hane kayar.
+G8 (küpler)         α(b³), b'nin yedinci dereceden bir sınıf polinomudur; sınıf modülü a = 2'dekinden (36, 60) büyük. Modülü bilmiyorum; 180, 360, 2520 gibi bir şey bekliyorum.
+G9 (pencere eni)    b ≥ 5'te pencerenin eni (ω − α) b ile büyümez; a'ya bağlı bir sayıyla sınırlıdır. Emin değilim.
+Beklenti: G1 – G6 tutar. G7 – G9 belirsiz.

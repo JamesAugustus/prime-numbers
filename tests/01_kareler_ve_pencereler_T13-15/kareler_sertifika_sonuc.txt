@@ -1,0 +1,16 @@
+ASAL KARELERİNDE OKUN YERİ: POLİNOM SERTİFİKALARI (Kasım 2026), program kareler_sertifika.py
+Her satır: b = M·t + c sınıfı; N = α(b) formülü; E_b(N) − 2N'nin t'nin polinomu olarak sabit olduğu (0 ya da 1).
+
+b =  36t + 5    N çift  sertifika  17  E_b(N) − 2N = 0  b ≥   41 için geçerli  küçükler [5] doğrudan: True  200 değer: True  PASS
+b =  36t + 17   N tek   sertifika  13  E_b(N) − 2N = 0  b ≥   17 için geçerli  küçükler [] doğrudan: True  200 değer: True  PASS
+b =  36t + 29   N çift  sertifika  17  E_b(N) − 2N = 0  b ≥   29 için geçerli  küçükler [] doğrudan: True  200 değer: True  PASS
+b =  60t + 11   N tek   sertifika  13  E_b(N) − 2N = 1  b ≥   11 için geçerli  küçükler [] doğrudan: True  200 değer: True  PASS
+b =  60t + 59   N tek   sertifika  13  E_b(N) − 2N = 1  b ≥   59 için geçerli  küçükler [] doğrudan: True  200 değer: True  PASS
+b =  12t + 1    N tek   sertifika  13  E_b(N) − 2N = 0  b ≥   13 için geçerli  küçükler [] doğrudan: True  200 değer: True  PASS
+b =  12t + 7    N çift  sertifika  17  E_b(N) − 2N = 0  b ≥   19 için geçerli  küçükler [7] doğrudan: True  200 değer: True  PASS
+b = 120t + 23   N tek   sertifika  13  E_b(N) − 2N = 0  b ≥   23 için geçerli  küçükler [] doğrudan: True  200 değer: True  PASS
+b = 120t + 83   N çift  sertifika  17  E_b(N) − 2N = 0  b ≥   83 için geçerli  küçükler [] doğrudan: True  200 değer: True  PASS
+b = 120t + 47   N çift  sertifika  17  E_b(N) − 2N = 0  b ≥   47 için geçerli  küçükler [] doğrudan: True  200 değer: True  PASS
+b = 120t + 107  N tek   sertifika  13  E_b(N) − 2N = 0  b ≥  107 için geçerli  küçükler [] doğrudan: True  200 değer: True  PASS
+
+bütün sınıflar: PASS

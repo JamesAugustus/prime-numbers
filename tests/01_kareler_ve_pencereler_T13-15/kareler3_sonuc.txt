@@ -1,0 +1,18 @@
+ASAL KARELERİ, p ≤ 1600: 249 asal; iki çözümlü 23, tek çözümlü 226; Δ(α) dağılımı {0: 217, 1: 32}
+mod 6: 2 sınıf; formül tam tutan 1, tutmayan 1 [5], asalı az olan 0
+     α = p⁵ + (2/3)p^4 + (2/3)p^3 + (4/3)p^2 + (3/2)p^1 + (-13/6)   sınıflar [1] (asal sayısı 121)
+mod 12: 4 sınıf; formül tam tutan 2, tutmayan 2 [5, 11], asalı az olan 0
+mod 36: 12 sınıf; formül tam tutan 9, tutmayan 3 [11, 23, 35], asalı az olan 0
+     α = p⁵ + (2/3)p^4 + (2/3)p^3 + (4/3)p^2 + (3/2)p^1 + (-13/6)   sınıflar [1, 7, 13, 19, 25, 31] (asal sayısı 121)
+     α = p⁵ + (2/3)p^4 + (5/6)p^3 + (7/9)p^2 + (7/6)p^1 + (-28/9)   sınıflar [5] (asal sayısı 22)
+     α = p⁵ + (2/3)p^4 + (5/6)p^3 + (7/9)p^2 + (11/9)p^1 + (-43/18)   sınıflar [17] (asal sayısı 19)
+     α = p⁵ + (2/3)p^4 + (5/6)p^3 + (7/9)p^2 + (25/18)p^1 + (-20/9)   sınıflar [29] (asal sayısı 21)
+mod 72: 24 sınıf; formül tam tutan 18, tutmayan 6 [11, 23, 35, 47, 59, 71], asalı az olan 0
+     α = p⁵ + (2/3)p^4 + (2/3)p^3 + (4/3)p^2 + (3/2)p^1 + (-13/6)   sınıflar [1, 7, 13, 19, 25, 31, 37, 43, 49, 55, 61, 67] (asal sayısı 121)
+     α = p⁵ + (2/3)p^4 + (5/6)p^3 + (7/9)p^2 + (7/6)p^1 + (-28/9)   sınıflar [5, 41] (asal sayısı 22)
+     α = p⁵ + (2/3)p^4 + (5/6)p^3 + (7/9)p^2 + (11/9)p^1 + (-43/18)   sınıflar [17, 53] (asal sayısı 19)
+     α = p⁵ + (2/3)p^4 + (5/6)p^3 + (7/9)p^2 + (25/18)p^1 + (-20/9)   sınıflar [29, 65] (asal sayısı 21)
+mod 108: 36 sınıf; formül tam tutan 16, tutmayan 6 [11, 23, 47, 59, 71, 107], asalı az olan 14
+mod 144: 48 sınıf; formül tam tutan 3, tutmayan 3 [11, 23, 71], asalı az olan 42
+mod 216: 72 sınıf; formül tam tutan 0, tutmayan 1 [11], asalı az olan 71
+süre 116 s

@@ -1,0 +1,47 @@
+KOPYALARI ÇIKAR, ASALLAR KALIR: SONUÇLAR (27 Kasım 2026). Tahminler TAHMIN.txt, program yokluk.py
+N = 1000000, √N = 1000, şerit sayısı 168 (q ≤ 1000)
+
+    k    q     δ_k          kalan R_k(N)   N·δ_k        D_k = en büyük |R_k(x) − x·δ_k|   D_k/√N   2^(k−1)   en büyüğün yeri x
+    1     2   0.500000       500000      500000.0              0.5                    0.001          1   3
+    2     3   0.333333       333334      333333.3              1.7                    0.002          2   7
+    3     5   0.266667       266668      266666.7              2.9                    0.003          4   19
+    4     7   0.228571       228574      228571.4              4.5                    0.005          8   199
+    5    11   0.207792       207796      207792.2              6.5                    0.007         16   113
+    6    13   0.191808       191813      191808.2              8.5                    0.009         32   11029
+    7    17   0.180525       180530      180525.4             11.4                    0.011         64   430757
+    8    19   0.171024       171028      171024.0             15.7                    0.016        128   24139
+    9    23   0.163588       163594      163588.2             20.1                    0.020        256   60169
+   10    29   0.157947       157948      157947.2             27.5                    0.027        512   60169
+   11    31   0.152852       152850      152852.2             36.5                    0.036       1024   102259
+   12    37   0.148721       148714      148721.0             44.7                    0.045       2048   127879
+   15    47   0.138704       138759      138704.1            102.3                    0.102      16384   368891
+   20    71   0.127798       128095      127797.7            309.9                    0.310     524288   916277
+   25    97   0.120317       120784      120317.3            470.5                    0.471   16777216   999029
+   30   113   0.114770       115105      114770.0            342.0                    0.342   536870912   169060
+   40   173   0.107242       106747      107242.3            800.6                    0.801        inf   467470
+   50   229   0.102038       100545      102037.6           1510.5                    1.510        inf   818958
+   75   379   0.093799        90253       93798.6           3550.2                    3.550        inf   995326
+  100   541   0.088750        84178       88749.9           4574.5                    4.575        inf   999906
+  125   691   0.085219        80614       85219.3           4607.3                    4.607        inf   999906
+  150   863   0.082540        78864       82540.0           3677.2                    3.677        inf   999906
+  168   997   0.080965        78498       80965.3           2468.4                    2.468        inf   999952
+
+Son: kalan 78498; π(10⁶) = 78 498 (bilinen). Kalan = asallar (şerit asalları silinmedi, onlar da asal).
+Y5: kalan / (N·δ_168) = 0.9695   (2·e^(−γ) = 1.1229)
+Doğru eğriyle: π(N) − li(N) = -129.5  → (π − li)/√N = -0.130
+
+Grafikler: yokluk_seritler.png, yokluk_sapma.png; veri yokluk_veri.csv. süre 1 s
+
+TAHMİNLERLE KARŞILAŞTIRMA (TAHMIN.txt Y1 – Y5)
+  Y1 tek şerit         TUTTU. D_1 = 0,5 (var yok var yok; sapma yarım sayıyı geçmiyor).
+  Y2 az şerit          TUTTU. D_k ≤ 2^(k−1) her k'da (k = 2: 1,7 ≤ 2; k = 5: 6,5 ≤ 16; k = 12: 44,7 ≤ 2048). Gerçek sapma sınırın çok altında.
+  Y3 √N'ye varış       TUTMADI. Tahmin k ≈ 10 – 20; ölçülen: k = 40'ta 0,80·√N, k ≈ 45'te √N'yi geçiyor. Sapma tahminden yavaş büyüyor.
+  Y4 son               TUTTU. 168 şerit silinince kalan tam 78 498 = π(10⁶); D_168 = 2,47·√N (1 – 10 aralığında).
+                       Ama bunun neredeyse hepsi x·δ çizgisinin yanlış eğri olmasından: doğru eğriyle (li) π(10⁶) − li(10⁶) = −129,5 = −0,13·√N.
+  Y5 bağımsızlık       TUTMADI (yön yanlış). kalan / (N·δ_168) = 0,9695: 1'den farklı, ama 1'in altında. Tahmin yazarken oranı ters
+                       çevirmişim: bilinen sınır (Mertens) bu oranın e^γ/2 = 0,8905'e gittiğini söylüyor (2e^(−γ) = 1,1229 tersi). 10⁶'da 0,9695.
+
+OKUNAN (ölçümden sonra)
+  Her şerit tek başına kusursuz düzenli (sapma ½). Üst üste bindikçe kalanın düzensizliği büyüyor; şeritler bağımsız olsaydı kalanın payı
+  δ_k olurdu, ama binişme bağımsız değil: son kalan bağımsızlık tahmininden %3 az (sınırda %11 az). Kalan (asallar) doğru eğriden (li)
+  yalnız 0,13·√N sapıyor: Riemann'ın söylediği boy (√N'yi aşmayan dalga) burada da görülüyor.

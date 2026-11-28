@@ -1,0 +1,30 @@
+GENEL KUVVET: HER TEK TABAN, HER a (Kasım 2026)
+Tahminler TAHMIN.txt (G1 – G9), ölçümden önce yazıldı. Kanıtların yazılı hâli: tezin Ek G'si
+
+SONUÇ
+  G1 tek yineleme            tuttu   Teorem 16 (KANIT, elle)
+  G2 yarım sınır             tuttu   Lemma 16.1
+  G3 öncesi eksi             tuttu   Teorem 17 (i)
+  G4 alt sınır               tuttu   Lemma 16.2 (max terimli hâli kanıtlandı)
+  G5 tek blok                tuttu   Teorem 17: çözümler b^(2a+1) … (b + 1)·b^(2a)
+  G6 kayma                   tuttu   Teorem 17 (iii)
+  G7 baş terimler            tuttu   n₀(b^a) = b^(2a+1) + (2/3)b^(2a) + ((3 + ε)/6)b^(2a−1) + …; iki hane yasası Q_a = O(b²) (SAYIM)
+  G8 küpler                  tuttu   42 sınıf, modüller 36, 60, 108, 120, 180, 420, 1260 (ekok 7560); Teorem 20
+  G9 pencere eni sınırlı     TUTMADI 809⁷: 817 çözüm; 5⁸: en 3669; 5⁹: en 91 850
+  beklenmeyen                        çift kuvvette çözüm olmayabilir: b ≡ 911 (mod 2520) ⇒ b⁴ atlar (−1 → 4); 911⁴'ün çözümü yok. Teorem 18.
+                                     a = 6'da çözümsüz en küçük taban 1031 (asal). a = 2 ve a = 8'de (b ≤ 30 001) yok.
+  kalıtım (SAYIM)                    a kuvvetinin sınıf polinomunun üst 2a − 1 katsayısı, a − 1 kuvvetinin polinomundan gelir (9, 42, 188 sınıfın hepsinde).
+  iki hane özdeşliği                 Teorem 19 (KANIT, elle): G_a(b²m + z) = b²·G_(a−1)(m − 1) + R, |R| < (2,5a + 1)·b².
+
+DOSYALAR
+  genel.py                         kesin hesap: V(m) yinelemeyle, blok aralıkları, bütün çözümler, ilk yetişme satırı (büyük tam sayılar)
+  test1.py, test1_sonuc.txt        33 tek taban, doğrudan sayımla karşılaştırma (G1 – G6; çözüm listeleri aynı)
+  test2.py, test2_sonuc.txt        3 ≤ b ≤ 30 001, a ≤ 9: 135 000 çift (V1 – V7)
+  sinif.py, sinif_a1 … a4 (.txt, .json)   sınıf ağacı: ilk yetişme satırının sınıf polinomları. a = 4: 188 sınıf, ekok 1 587 600.
+  sinif_a5.*                       TAM DEĞİL: arama aracı beşinci kuvvette dört dalı kapatamadı; modül listesi güvenilir değil.
+  genel_sertifika.py, genel_sertifika_a3_sonuc.txt, _a4_sonuc.txt   polinom sertifikaları: a = 3'te 48, a = 4'te 207, hepsi PASS
+  kesif1 … kesif4.py               keşif betikleri (kesif4: 911⁴'ün bağımsız kapalı toplamla doğrulanması)
+
+AÇIK KALAN
+  Kalıtımın ve iki hane yasasının kanıtı; küpte N(b)'nin ilk çözüm olduğunun bütün tabanlar için kanıtı;
+  a ≥ 5 sınıfları; çift kuvvetlerde çözümsüz sınıfların tam listesi; pencerenin içi (çözüm sayısı ve en).

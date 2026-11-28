@@ -1,0 +1,54 @@
+GENEL KUVVET: SINIF POLİNOMLARININ SERTİFİKASI, a = 3 (Kasım 2026), program genel_sertifika.py
+Her satır: b = M·t + c; N = n*(b) polinomu; Δ(N) = E_b(N) − 3·N ve Δ(N − 1), t'nin polinomu olarak sabit mi.
+
+b =     36t + 1       sertifika  44  Δ(N − 1) = -2, Δ(N) = 0  çözüm  b ≥     37 için  küçüklerden uymayan []  60 değer: True  PASS
+b =     36t + 13      sertifika  44  Δ(N − 1) = -1, Δ(N) = 0  çözüm  b ≥     49 için  küçüklerden uymayan []  60 değer: True  PASS
+b =     36t + 25      sertifika  44  Δ(N − 1) = -2, Δ(N) = 0  çözüm  b ≥     25 için  küçüklerden uymayan []  60 değer: True  PASS
+b =     60t + 19      sertifika  44  Δ(N − 1) = -1, Δ(N) = 2  çözüm  b ≥     19 için  küçüklerden uymayan []  60 değer: True  PASS
+b =     60t + 31      sertifika  44  Δ(N − 1) = -2, Δ(N) = 1  çözüm  b ≥     31 için  küçüklerden uymayan []  60 değer: True  PASS
+b =     60t + 55      sertifika  44  Δ(N − 1) = -3, Δ(N) = 0  çözüm  b ≥     55 için  küçüklerden uymayan []  60 değer: True  PASS
+b =     36t + 5       sertifika  44  Δ(N − 1) = -1, Δ(N) = 0  çözüm  b ≥     41 için  küçüklerden uymayan [5]  60 değer: True  PASS
+b =     60t + 35      sertifika  44  Δ(N − 1) = -2, Δ(N) = 2  çözüm  b ≥     35 için  küçüklerden uymayan []  60 değer: True  PASS
+b =    108t + 17      sertifika  44  Δ(N − 1) = -2, Δ(N) = 0  çözüm  b ≥     17 için  küçüklerden uymayan []  60 değer: True  PASS
+b =    108t + 53      sertifika  44  Δ(N − 1) = -1, Δ(N) = 0  çözüm  b ≥     53 için  küçüklerden uymayan []  60 değer: True  PASS
+b =    108t + 89      sertifika  44  Δ(N − 1) = -2, Δ(N) = 0  çözüm  b ≥     89 için  küçüklerden uymayan []  60 değer: True  PASS
+b =    120t + 23      sertifika  44  Δ(N − 1) = -2, Δ(N) = 0  çözüm  b ≥     23 için  küçüklerden uymayan []  60 değer: True  PASS
+b =    120t + 47      sertifika  44  Δ(N − 1) = -3, Δ(N) = 0  çözüm  b ≥     47 için  küçüklerden uymayan []  60 değer: True  PASS
+b =    120t + 83      sertifika  44  Δ(N − 1) = -3, Δ(N) = 0  çözüm  b ≥     83 için  küçüklerden uymayan []  60 değer: True  PASS
+b =    120t + 107     sertifika  44  Δ(N − 1) = -1, Δ(N) = 0  çözüm  b ≥    107 için  küçüklerden uymayan []  60 değer: True  PASS
+b =    180t + 29      sertifika  44  Δ(N − 1) = -3, Δ(N) = 0  çözüm  b ≥     29 için  küçüklerden uymayan []  60 değer: True  PASS
+b =    180t + 65      sertifika  44  Δ(N − 1) = -3, Δ(N) = 0  çözüm  b ≥     65 için  küçüklerden uymayan []  60 değer: True  PASS
+b =    180t + 101     sertifika  44  Δ(N − 1) = -3, Δ(N) = 0  çözüm  b ≥    101 için  küçüklerden uymayan []  60 değer: True  PASS
+b =    180t + 137     sertifika  44  Δ(N − 1) = -2, Δ(N) = 0  çözüm  b ≥    137 için  küçüklerden uymayan []  60 değer: True  PASS
+b =    180t + 173     sertifika  44  Δ(N − 1) = -2, Δ(N) = 0  çözüm  b ≥    173 için  küçüklerden uymayan []  60 değer: True  PASS
+b =    420t + 11      sertifika  44  Δ(N − 1) = -2, Δ(N) = 1  çözüm  b ≥     11 için  küçüklerden uymayan []  60 değer: True  PASS
+b =    420t + 119     sertifika  44  Δ(N − 1) = -2, Δ(N) = 2  çözüm  b ≥    119 için  küçüklerden uymayan []  60 değer: True  PASS
+b =    420t + 131     sertifika  44  Δ(N − 1) = -1, Δ(N) = 2  çözüm  b ≥    131 için  küçüklerden uymayan []  60 değer: True  PASS
+b =    420t + 191     sertifika  44  Δ(N − 1) = -2, Δ(N) = 2  çözüm  b ≥    191 için  küçüklerden uymayan []  60 değer: True  PASS
+b =    420t + 299     sertifika  44  Δ(N − 1) = -2, Δ(N) = 2  çözüm  b ≥    299 için  küçüklerden uymayan []  60 değer: True  PASS
+b =    420t + 311     sertifika  44  Δ(N − 1) = -3, Δ(N) = 0  çözüm  b ≥    311 için  küçüklerden uymayan []  60 değer: True  PASS
+b =    420t + 371     sertifika  44  Δ(N − 1) = -2, Δ(N) = 2  çözüm  b ≥    371 için  küçüklerden uymayan []  60 değer: True  PASS
+b =   1260t + 59      sertifika  44  Δ(N − 1) = -2, Δ(N) = 1  çözüm  b ≥     59 için  küçüklerden uymayan []  60 değer: True  PASS
+b =   1260t + 179     sertifika  44  Δ(N − 1) = -1, Δ(N) = 2  çözüm  b ≥    179 için  küçüklerden uymayan []  60 değer: True  PASS
+b =   1260t + 359     sertifika  44  Δ(N − 1) = -2, Δ(N) = 1  çözüm  b ≥    359 için  küçüklerden uymayan []  60 değer: True  PASS
+b =   1260t + 479     sertifika  44  Δ(N − 1) = -1, Δ(N) = 2  çözüm  b ≥    479 için  küçüklerden uymayan []  60 değer: True  PASS
+b =   1260t + 599     sertifika  44  Δ(N − 1) = -3, Δ(N) = 0  çözüm  b ≥    599 için  küçüklerden uymayan []  60 değer: True  PASS
+b =   1260t + 779     sertifika  44  Δ(N − 1) = -1, Δ(N) = 2  çözüm  b ≥    779 için  küçüklerden uymayan []  60 değer: True  PASS
+b =   1260t + 899     sertifika  44  Δ(N − 1) = -3, Δ(N) = 0  çözüm  b ≥    899 için  küçüklerden uymayan []  60 değer: True  PASS
+b =   1260t + 1019    sertifika  44  Δ(N − 1) = -2, Δ(N) = 1  çözüm  b ≥   1019 için  küçüklerden uymayan []  60 değer: True  PASS
+b =   1260t + 1199    sertifika  44  Δ(N − 1) = -3, Δ(N) = 0  çözüm  b ≥   1199 için  küçüklerden uymayan []  60 değer: True  PASS
+b =    120t + 7       sertifika  44  Δ(N − 1) = -2, Δ(N) = 0  çözüm  b ≥    127 için  küçüklerden uymayan []  60 değer: True  PASS
+b =    120t + 67      sertifika  44  Δ(N − 1) = -2, Δ(N) = 0  çözüm  b ≥     67 için  küçüklerden uymayan []  60 değer: True  PASS
+b =    120t + 43      sertifika  44  Δ(N − 1) = -2, Δ(N) = 0  çözüm  b ≥     43 için  küçüklerden uymayan []  60 değer: True  PASS
+b =    120t + 103     sertifika  44  Δ(N − 1) = -2, Δ(N) = 0  çözüm  b ≥    103 için  küçüklerden uymayan []  60 değer: True  PASS
+b =    840t + 71      sertifika  44  Δ(N − 1) = -2, Δ(N) = 2  çözüm  b ≥     71 için  küçüklerden uymayan []  60 değer: True  PASS
+b =    840t + 491     sertifika  44  Δ(N − 1) = -2, Δ(N) = 2  çözüm  b ≥    491 için  küçüklerden uymayan []  60 değer: True  PASS
+b =    840t + 239     sertifika  44  Δ(N − 1) = -2, Δ(N) = 2  çözüm  b ≥    239 için  küçüklerden uymayan []  60 değer: True  PASS
+b =    840t + 659     sertifika  44  Δ(N − 1) = -2, Δ(N) = 2  çözüm  b ≥    659 için  küçüklerden uymayan []  60 değer: True  PASS
+b =    840t + 251     sertifika  44  Δ(N − 1) = -2, Δ(N) = 2  çözüm  b ≥    251 için  küçüklerden uymayan []  60 değer: True  PASS
+b =    840t + 671     sertifika  44  Δ(N − 1) = -2, Δ(N) = 2  çözüm  b ≥    671 için  küçüklerden uymayan []  60 değer: True  PASS
+b =    840t + 419     sertifika  44  Δ(N − 1) = -2, Δ(N) = 2  çözüm  b ≥    419 için  küçüklerden uymayan []  60 değer: True  PASS
+b =    840t + 839     sertifika  44  Δ(N − 1) = -2, Δ(N) = 2  çözüm  b ≥    839 için  küçüklerden uymayan []  60 değer: True  PASS
+
+48 sınıf (eşlik bölünmesinden sonra); (Δ(N − 1), Δ(N)) dağılımı: [((-3, 0), 10), ((-2, 0), 11), ((-2, 1), 5), ((-2, 2), 13), ((-1, 0), 4), ((-1, 2), 5)]
+bütün sınıflar: PASS   süre 4 s

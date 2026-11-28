@@ -1,0 +1,61 @@
+KARESİZ OLMAYAN KOPYALARIN OKU: SONUÇLAR (Kasım 2026). Tahminler TAHMIN.txt, program kopya_oku.py
+
+1. Asal kuvvetlerinin pencereleri (q^a ≤ 1000, a ≥ 2; tarama 3·q^(2a+1)'e, q = 2'de 3·4^(a+1)'e kadar; pencere hep taramanın ilk yarısında kapanıyor)
+     q^a        α (ilk K ≥ n)   ω (son K ≤ n)   çözüm sayısı   α / q^(2a+1)   ω / q^(2a+1)
+     2^2  =    4             60             75         12        0.9375         1.1719
+     2^3  =    8            252            329         11        0.9844         1.2852
+     2^4  =   16           1020           1339          7        0.9961         1.3076
+     2^5  =   32           4092           5435         15        0.9990         1.3269
+     2^6  =   64          16380          21818         21        0.9998         1.3317
+     2^7  =  128          65532          87353         27        0.9999         1.3329
+     2^8  =  256         262140         349497         46        1.0000         1.3332
+     2^9  =  512        1048572        1398072         56        1.0000         1.3333
+     3^2  =    9            321            356          7        1.3210         1.4650
+     3^3  =   27           2913           3272         21        1.3320         1.4961
+     3^4  =   81          26241          29515         28        1.3332         1.4995
+     3^5  =  243         236193         265710         33        1.3333         1.4999
+     3^6  =  729        2125761        2391473         31        1.3333         1.5000
+     5^2  =   25           3668           3669          2        1.1738         1.1741
+     5^3  =  125          91848          91856          9        1.1757         1.1758
+     5^4  =  625        2296708        2296717         10        1.1759         1.1759
+     7^2  =   49          18710          18710          1        1.1132         1.1132
+     7^3  =  343         916972         916973          2        1.1134         1.1134
+    11^2  =  121         172015         172015          1        1.0681         1.0681
+    13^2  =  169         392041         392041          1        1.0559         1.0559
+    17^2  =  289        1479875        1479875          1        1.0423         1.0423
+    19^2  =  361        2568060        2568060          1        1.0371         1.0371
+    23^2  =  529        6633447        6633447          1        1.0306         1.0306
+    29^2  =  841       21003686       21003686          1        1.0240         1.0240
+    31^2  =  961       29266018       29266018          1        1.0222         1.0222
+   2'nin kuvvetleri: α = 4^(a+1) − 4 mü? a=2: evet, a=3: evet, a=4: evet, a=5: evet, a=6: evet, a=7: evet, a=8: evet, a=9: evet
+   3'ün kuvvetleri: α = 4·9^a − 3 mü? a=2: evet, a=3: evet, a=4: evet, a=5: evet, a=6: evet
+
+2. İki ya da daha çok asal çarpanı olan ve karesiz olmayan m ≤ 1000: 367 sayı
+   pencereleri ayrık: 364  (çözümler = en sonda başlayan çarpanın çözümleri; m ≤ 400'deki 136 tanesi doğrudan sayıldı, bozan 0)
+   pencereleri iç içe: 3  → kurala uyan 0: [];  uymayan 3: [72, 360, 544]
+   m = 72 = 2^3 · 3^2
+      pencereler [α, ω]: 8: [252, 329]; 9: [321, 356]
+      gerçek çözümler (9): [321, 323, 324, 325, 326, 327, 328, 340, 356]
+      kuralın verdiği (7): [321, 325, 326, 327, 328, 340, 356]
+   m = 360 = 2^3 · 3^2 · 5
+      pencereler [α, ω]: 8: [252, 329]; 9: [321, 356]; 5: [144, 144]
+      gerçek çözümler (9): [321, 323, 324, 325, 326, 327, 328, 340, 356]
+      kuralın verdiği (7): [321, 325, 326, 327, 328, 340, 356]
+   m = 544 = 2^5 · 17
+      pencereler [α, ω]: 32: [4092, 5435]; 17: [5118, 5118]
+      gerçek çözümler (13): [5118, 5120, 5121, 5371, 5372, 5377, 5378, 5379, 5380, 5432, 5433, 5434, 5435]
+      kuralın verdiği (1): [5118]
+
+süre 13 s
+
+TAHMİNLERLE KARŞILAŞTIRMA (TAHMIN.txt C1 – C4)
+  C1 ayrık pencerede kural      TUTTU. 364 ayrık pencereli sayının hepsi kurala uyuyor (kanıtlı; m ≤ 400'deki 136'sı doğrudan sayıldı, bozan 0).
+  C2 istisnalar = iç içe        TUTTU. İç içe pencereli sayılar tam üç tane: 72, 360, 544; yayımlanan üç istisnanın kendisi.
+  C3 iç içe ama kurala uyan     TUTMADI. Böyle sayı yok: iç içe pencereli üç sayının üçü de kuralın dışında.
+  C4 pencerenin başı            TUTTU. 2'nin kuvvetlerinde α = 4^(a+1) − 4 (a = 2 … 9); 3'ün kuvvetlerinde α = 4·9^a − 3 (a = 2 … 6).
+
+OKUNAN (ölçümden sonra)
+  2'nin kuvvetlerinde ω/4^(a+1) → 4/3; 3'ün kuvvetlerinde α/3^(2a+1) → 4/3, ω/3^(2a+1) → 3/2. 5'in kuvvetlerinde pencere dar (2, 9, 10 çözüm),
+  7 ve daha büyük asalların karelerinde tek satır (49, 121, 169, 289, 361, 529, 841, 961).
+  α(2^a) = 4^(a+1) − 4 için elde: m = 2^(2a+1) − 2'de H(m) = 2(a − 1)·m, yani E_2(2m) = 2a·m tam eşit (kâğıt üstünde); öncesinin eksi olduğu kanıtlanmadı.
+  Kesin cümle (kanıtlı): n, m'nin çözümüdür ⇔ bir asal kuvveti çarpanında K = n ve ötekilerde K ≥ n. Tez Teorem 11.

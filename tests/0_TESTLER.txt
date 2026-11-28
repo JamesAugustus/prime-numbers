@@ -1,0 +1,24 @@
+TESTLER: PROGRAMLAR VE HAM SONUÇLAR
+James Augustus · ORCID 0009-0002-7286-7730 · Kasım 2026 · doi:10.5281/zenodo.24597090
+
+Her klasörde testin programı (.py) ve programın kendi yazdığı çıktı (*_sonuc.txt, SONUC.txt) durur.
+Özet tablo: ../tr/pdf/TEST_SONUCLARI.pdf. Her program python3 ile tek başına koşar, internet istemez.
+
+  klasör                                 ne sınanır                                      tezde
+  00_tez_dogrulama                       tezdeki her sayı, Teorem 1–6 ve ritim,          Bölüm 3–8, Ek A
+                                         tek tek sayıldı (tez_dogrula.py, kanit_dogrula.py)
+  01_kareler_ve_pencereler_T13-15        asal karesinin oku, 3'ün kuvvetleri, pencere    Teorem 13, 14, 15
+                                         sonları, polinom sertifikaları
+  02_genel_kuvvet_T16-22                 tek yineleme, pencere yeri, varlık (911⁴),      Teorem 16–22
+                                         iki hane kayma, küp sınıfları, baş terimler
+  03_simgesel_siniflar_T23               bütün sınıfın simgesel hesabı, a = 1…6;         Teorem 23
+                                         birlesik_a*.txt her kuvvetin birleşik sonucu
+                                         (a = 6 koşuyor)
+  04_esik_yasasi_T24                     eşik yasası 2a = (m − 1)q + r ve kanıt adımları Teorem 24
+  05_kopyanin_oku                        kopyanın oku = en büyük asal çarpanının oku     Bölüm 5
+  06_kopya_seritleri                     10⁶'ya kadar 168 şerit, kalan 78 498 asal       Bölüm 1, 8
+  07_evrenler_ortak_artis                m kata katlama, ortak artış ½                   Bölüm 7
+  08_yazi_tura                           Mertens M(x) ve π(x) − li(x), iki modelle       Bölüm 1.2
+
+Koşu: klasöre girip  python3 <program>.py  (simgesel hesap: python3 simge.py <a> <M> <c>,
+birleştirme: python3 birlestir.py <a>). Ağır koşular saatler sürebilir.

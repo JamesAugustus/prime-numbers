@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>FactorX mini</title>
+<style>
+:root{--k:#111;--g:#6b6b6b;--a:#d8d6cf;--z:#f4f2ec}
+*{box-sizing:border-box}
+body{font-family:Georgia,"Noto Serif","DejaVu Serif",serif;margin:0;background:var(--z);color:var(--k);font-size:17px;line-height:1.6}
+header{padding:26px 34px 10px;border-bottom:1px solid var(--k);max-width:1100px;margin:0 auto}
+header h1{margin:0;font-size:26px;font-weight:normal;letter-spacing:.02em}header p{margin:4px 0 0;color:var(--g);font-size:14px}
+nav{display:flex;flex-wrap:wrap;gap:0;padding:0 34px;max-width:1100px;margin:0 auto;border-bottom:1px solid var(--a)}
+nav button{border:0;border-bottom:2px solid transparent;padding:12px 16px 10px;background:none;cursor:pointer;font:inherit;font-size:15px;color:var(--g)}
+nav button.on{color:var(--k);border-bottom:2px solid var(--k)}
+section{display:none;padding:22px 34px;max-width:1100px;margin:0 auto}section.on{display:block}
+label{margin-right:16px;font-size:15px}
+input{font:inherit;font-size:15px;width:96px;padding:3px 6px;border:0;border-bottom:1px solid var(--k);background:transparent;color:var(--k)}
+button.go{font:inherit;font-size:15px;padding:4px 14px;border:1px solid var(--k);background:transparent;color:var(--k);cursor:pointer;margin-right:6px}
+button.go:hover{background:var(--k);color:var(--z)}
+.kutu{border-top:1px solid var(--a);padding:14px 0;margin:10px 0}
+canvas{width:100%;height:340px;border-top:1px solid var(--a);border-bottom:1px solid var(--a);margin:10px 0}
+table{border-collapse:collapse;font-size:15px}td,th{border-bottom:1px solid var(--a);padding:3px 14px;text-align:right;font-weight:normal}th{color:var(--g)}
+.iyi{font-weight:bold;text-decoration:underline;text-underline-offset:3px}.kotu{font-style:italic}.gri{color:var(--g);font-size:15px}
+pre{font-family:inherit;font-size:16px;line-height:1.7;white-space:pre-wrap;margin:0}
+</style></head><body>
+<header><h1>FactorX mini <a href="FACTORX_MINI.html" style="float:right;font-size:15px;color:inherit">Türkçe</a></h1><p>© 2026 James Augustus · ORCID <a href="https://orcid.org/0009-0002-7286-7730" style="color:inherit">0009-0002-7286-7730</a> · doi <a href="https://doi.org/10.5281/zenodo.24597090" style="color:inherit">10.5281/zenodo.24597090</a> · MIT License · folding numbers and counting carries</p></header>
+<nav><button data-s="fx" class="on">1. FactorX</button><button data-s="bd">2. Bow Draw and growth</button><button data-s="gf">3. General formula</button><button data-s="sy">4. Counter: +1 at each prime</button><button data-s="nf">5. The single formula</button></nav>
+
+<section id="fx" class="on">
+<div class="kutu">When the count meets itself, a new one is born. Type the notation yourself: <b>{x,y}</b>, the product of the central coefficients of rows y to x (x at most 2 000 000). The opened core becomes the anchor: if you then type a larger x, it continues row by row from the end of the anchor ({10000,0} after {5000,0} starts at 5001). The result is also checked with the closed sum. "Walk through automatically" goes row by row from y to x; a prime enters at its own row with exactly 1. The exponent of each prime is the total of the carries produced when folding in that prime's base.</div>
+<label>notation <input id="fx_not" value="{33,0}" style="width:130px"></label><button class="go" onclick="fx()">compute</button> <button class="go"  onclick="oynat()">walk through automatically</button> <label>speed <input id="fx_hiz" value="250" style="width:60px"> ms</label><input id="fx_n" type="hidden" value="33"><input id="fx_y" type="hidden" value="0"><div class="kutu" id="fx_oyn" style="display:none"></div>
+<div class="kutu" id="fx_cek"></div>
+<div class="kutu"><b>Prime tracking.</b> If at step k a prime appears that never appeared before, then k is prime and that prime is k itself. <div id="fx_tak"></div></div>
+<div class="kutu"><b>The next prime, without division (dials).</b> The dial of every prime up to p moves one step at a time; where no dial is at zero, there is a prime (p &lt; n &lt; p²).
+<br><label>p <input id="fx_p" value="7"></label><label>how many <input id="fx_k" value="12"></label><button class="go" onclick="kd()">find</button><div id="fx_kad"></div></div>
+</section>
+
+<section id="bd">
+<div class="kutu">In base b, fold the number in two and count the carries. d(n) = total carries − number of rows. The arrow is the single row where d equals 0. In every odd base the path comes with the same rhythm: one beat every 2b² rows, each beat b + 1 lower than the previous one.</div>
+<label>base b <input id="bd_b" value="11"></label><button class="go" onclick="bd()">draw</button>
+<canvas id="bd_c" width="2000" height="680"></canvas>
+<div class="kutu" id="bd_s"></div>
+<div class="kutu"><b>Rhythm: d at the start of each beat.</b><div id="bd_r"></div></div>
+</section>
+
+<section id="gf">
+<div class="kutu">All universes in one loop: fold the number into <b>m</b> parts, add them in base <b>b</b>, count the carries. The arrow is where the carries first reach <b>a</b> per row (the threshold). Threshold law: if 2a = (m − 1)·q + r, the arrow ≈ (r + 1)·b^(q+1).</div>
+<label>m (folds) <input id="gf_m" value="4"></label><label>b (base) <input id="gf_b" value="31"></label><label>a (threshold) <input id="gf_a" value="2"></label><button class="go" onclick="gf()">compute</button>
+<canvas id="gf_c" width="2000" height="680"></canvas>
+<div class="kutu" id="gf_s"></div>
+</section>
+
+<section id="sy">
+<div class="kutu"><b>Exactly 1 at each prime.</b> Fold into m parts and find the row where each number b <b>first</b> appears in the product of central coefficients: first(b). A prime appears exactly at its own row, with exactly 1: first(p) = p. A copy (composite) always appears before its own row: first(b) &lt; b. In the chart the primes touch the diagonal: the points that touch themselves are the primes. The counter goes up by exactly 1 at each touch; the next touch is the next prime.</div>
+<label>up to b <input id="sy_n" value="200"></label><label>m (folds) <input id="sy_m" value="2"></label><label>next prime after <input id="sy_p" value="97"></label><button class="go" onclick="sy()">count</button>
+<canvas id="sy_c" width="2000" height="900"></canvas>
+<div class="kutu" id="sy_s"></div>
+</section>
+<section id="nf"><pre id="nf_t"></pre></section>
+
+<script>
+// FactorX mini: hesap çekirdeği (tarayıcıda ve node'da aynı). Bağımlılık yok.
+function hsum(x, b) { let s = 0; while (x > 0) { s += x % b; x = Math.floor(x / b); } return s; }
+// e(k): k'yi m kata katlayıp (k_j = ⌊(k + j)/m⌋) b tabanında toplarken çıkan elde (çoklu elde sayılır)
+function elde(k, m, b) { let s = 0; for (let j = 0; j < m; j++) s += hsum(Math.floor((k + j) / m), b); return (s - hsum(k, b)) / (b - 1); }
+// d(n) = E(n) − a·n dizisi, n = 0 … N
+function yol(N, m, b, a) { const d = new Float64Array(N + 1); let E = 0; for (let k = 1; k <= N; k++) { E += elde(k, m, b); d[k] = E - a * k; } return d; }
+// ilk yetişme satırı n₀ ve bütün eşitlik satırları (0 ≤ d ≤ a − 1)
+function ok(m, b, a, N) { const d = yol(N, m, b, a); let n0 = -1; const coz = []; for (let k = 1; k <= N; k++) { if (n0 < 0 && d[k] >= 0) n0 = k; if (d[k] >= 0 && d[k] <= a - 1) coz.push(k); } return { n0, coz, d }; }
+// Bow Draw formülü (Teorem 1 ve makale): ikiye katlama, a = 1
+function bowdraw(b) {
+  if (b === 2) return 12; if (b === 3) return 33;
+  if (b % 2 === 0) return b ** 3 + b * b + b - 2;
+  if (b % 6 === 1) return b ** 3 + (2 * b * b + 2 * b - 7) / 3;
+  if (b % 6 === 3) return b ** 3 + (2 * b * b + 2 * b - 6) / 3;
+  return b ** 3 + (4 * b * b + 5 * b - 11) / 6;
+}
+// Teorem 3: b asal ⇔ okun formül yerinde eldeler tam satır sayısına eşit
+// V_b(N): orta haneler çarpımında b'nin kaç kere bulunduğu = en küçük ⌊E(N, q)/e⌋, q^e ‖ b (Kummer: E(N, q) = elde toplamı q tabanında)
+function carpanlar(b) { const f = []; let x = b; for (let q = 2; q * q <= x; q++) { let e = 0; while (x % q === 0) { x /= q; e++; } if (e) f.push([q, e]); } if (x > 1) f.push([x, 1]); return f; }
+function V(N, b) { return Math.min(...carpanlar(b).map(([q, e]) => { let E = 0; for (let k = 1; k <= N; k++) E += elde(k, 2, q); return Math.floor(E / e); })); }
+function asallik(b) { const n = bowdraw(b); const v = V(n, b); return { n, V: v, asal: v === n }; }
+// eşik yasası (Teorem 24): 2a = (m − 1)q + r ⇒ n₀ ≈ (r + 1)·b^(q+1)
+function esik(m, b, a) { const q = Math.floor(2 * a / (m - 1)), r = 2 * a - (m - 1) * q; return { q, r, tahmin: (r + 1) * b ** (q + 1) }; }
+// asal üssü (Legendre) ve FactorX çekirdeği core{n,0} = C(0,0)·C(1,0)·…·C(n,⌊n/2⌋): p'nin üssü = E(n, p)
+function asallar(N) { const s = new Uint8Array(N + 1); const P = []; for (let i = 2; i <= N; i++) { if (!s[i]) { P.push(i); for (let j = i * i; j <= N; j += i) s[j] = 1; } } return P; }
+function cekirdek(n, y) { y = y || 0; return asallar(Math.max(2, n)).map(p => { let E = 0; for (let k = Math.max(1, y, p); k <= n; k++) E += elde(k, 2, p); return [p, E]; }).filter(x => x[1] > 0); }
+// Teorem 5 (asal takibi): k. adımda daha önce düşmemiş bir asal ilk kez düşer ⇔ k asal
+function takip(N) { const gor = new Set(), L = []; for (let k = 2; k <= N; k++) { const yeni = asallar(k).filter(p => !gor.has(p) && elde(k, 2, p) > 0 && p === k); yeni.forEach(p => gor.add(p)); L.push([k, yeni.length ? yeni[0] : null]); } return L; }
+// Teorem 6 (kadranlar): p'den sonraki asallar, p < n < p², bölme yapmadan: her q ≤ p için kadran (n mod q) adım adım ilerler
+function kadran(p, adet) { const Q = asallar(p); const kad = Q.map(q => (p + 1) % q); const bulunan = []; for (let n = p + 1; n < p * p && bulunan.length < adet; n++) { let hic = false; for (let i = 0; i < Q.length; i++) { if (kad[i] === 0) hic = true; kad[i] = kad[i] + 1 === Q[i] ? 0 : kad[i] + 1; } if (!hic) bulunan.push(n); } return bulunan; }
+if (typeof module !== "undefined") module.exports = { V, carpanlar, hsum, elde, yol, ok, bowdraw, asallik, esik, cekirdek, takip, kadran, asallar };
+// Sayaç (Teorem 5'in duali): b'nin orta haneler çarpımında ilk kez göründüğü satır.
+//   ilk(b) = en küçük n öyle ki her q^e ‖ b için E_m(n, q) ≥ e.  b asal ⇔ ilk(b) = b ve orada tam 1 düşer.
+function ilkler(N, m) {
+  const P = asallar(N), ilkq = new Map();
+  for (const q of P) { const L = []; const ust = Math.ceil(Math.log(N + 1) / Math.log(q)) + 1; for (let n = q; n <= N && L.length < ust; n++) { const e = elde(n, m, q); for (let t = 0; t < e; t++) L.push(n); } ilkq.set(q, L); }
+  const sonuc = new Int32Array(N + 1);
+  for (let b = 2; b <= N; b++) { let enb = 0; for (const [q, e] of carpanlar(b)) { const L = ilkq.get(q); enb = Math.max(enb, L.length >= e ? L[e - 1] : Infinity); } sonuc[b] = enb; }
+  return sonuc;
+}
+if (typeof module !== "undefined") Object.assign(module.exports, { ilkler });
+// Çekirdeğin üsleri, satırları dolaşmadan (kapalı toplam, BigInt): v_p(çekirdek{N,0}) = Σ_{q=p^i ≤ N+1} [F(N,q) − F(N,2q) − F(N+1,2q)]
+function Fk(N, m) { const Q = (N + 1n) / m; return m * Q * (Q - 1n) / 2n + Q * (N + 1n - m * Q); }
+function Ek(N, p) { N = BigInt(N); p = BigInt(p); if (N < 0n) return 0n; let e = 0n, q = p; while (q <= N + 1n) { e += Fk(N, q) - Fk(N, 2n * q) - Fk(N + 1n, 2n * q); q *= p; } return e; }
+// çekirdek{x,y} = çekirdek{x,0} / çekirdek{y−1,0}: üsler çıkarılır (aradaki fark)
+function cekirdekK(x, y) { y = y || 0; return asallar(Math.max(2, x)).map(p => [p, Ek(x, p) - Ek(y - 1, p)]).filter(z => z[1] > 0n); }
+if (typeof module !== "undefined") Object.assign(module.exports, { Ek, cekirdekK });
+
+document.querySelectorAll("nav button").forEach(x => x.onclick = () => { document.querySelectorAll("nav button,section").forEach(y => y.classList.remove("on")); x.classList.add("on"); document.getElementById(x.dataset.s).classList.add("on"); });
+const sup = n => String(n).split("").map(c => "⁰¹²³⁴⁵⁶⁷⁸⁹"[+c]).join("");
+const say = x => x.toLocaleString("en-US");
+function ciz(id, d, isaret, adim) {
+  const c = document.getElementById(id), g = c.getContext("2d"), W = c.width, H = c.height, N = d.length - 1;
+  let lo = 0, hi = 0; for (let i = 0; i <= N; i++) { if (d[i] < lo) lo = d[i]; if (d[i] > hi) hi = d[i]; } hi = Math.max(hi, 1); lo = Math.min(lo, -1);
+  const X = n => 60 + (W - 80) * n / N, Y = v => 20 + (H - 60) * (hi - v) / (hi - lo);
+  g.clearRect(0, 0, W, H); g.strokeStyle = "#cfcdc6"; g.lineWidth = 2; g.beginPath(); g.moveTo(60, Y(0)); g.lineTo(W - 20, Y(0)); g.stroke();
+  if (adim) { g.strokeStyle = "#e3e1da"; for (let n = adim; n < N; n += adim) { g.beginPath(); g.moveTo(X(n), 20); g.lineTo(X(n), H - 40); g.stroke(); } }
+  g.strokeStyle = "#111"; g.lineWidth = 2; g.beginPath(); const s = Math.max(1, Math.floor(N / 4000));
+  for (let n = 0; n <= N; n += s) { let a = d[n], b = d[n]; for (let k = n; k < Math.min(N + 1, n + s); k++) { a = Math.min(a, d[k]); b = Math.max(b, d[k]); } if (n === 0) g.moveTo(X(n), Y(d[0])); g.lineTo(X(n), Y(a)); g.lineTo(X(n), Y(b)); }
+  g.stroke(); g.fillStyle = "#6b6b6b"; g.font = "24px Georgia, serif"; g.fillText(say(hi), 4, Y(hi) + 8); g.fillText("0", 30, Y(0) + 8); g.fillText(say(lo), 4, Y(lo)); g.fillText("n = " + say(N), W - 220, H - 10);
+  if (isaret != null && isaret >= 0) { g.fillStyle = "#111"; g.beginPath(); g.arc(X(isaret), Y(d[isaret]), 10, 0, 7); g.fill(); g.fillText("arrow: " + say(isaret), Math.min(X(isaret) + 14, W - 230), Y(d[isaret]) - 14); }
+}
+function notasyon() { const s = document.getElementById("fx_not").value.match(/-?\d+/g) || ["33", "0"]; let x = +s[0], y = s.length > 1 ? +s[1] : 0; if (y > x) [x, y] = [y, x]; document.getElementById("fx_n").value = x; document.getElementById("fx_y").value = y; return [x, y]; }
+let oyn = null, oyn_son = null, fx_son = null;
+function oynat() {
+  if (oyn) { clearInterval(oyn); oyn = null; return; }
+  const [x, y] = notasyon(); const kutu = document.getElementById("fx_oyn"); kutu.style.display = "block";
+  const P = asallar(Math.max(2, x)); let us = new Map(), k = Math.max(1, y);
+  if (oyn_son && oyn_son.y === y && oyn_son.k <= x) { us = oyn_son.us; k = oyn_son.k; kutu.innerHTML = "<span class=gri>" + (k - 1) + ": continuing from this row</span>"; }
+  const hiz = Math.max(20, +document.getElementById("fx_hiz").value | 0);
+  oyn = setInterval(() => {
+    if (k > x) { clearInterval(oyn); oyn = null; kutu.innerHTML += "<br><b>done:</b> {" + x + "," + y + "}"; return; }
+    const yeni = [];
+    for (const p of P) { if (p > k) break; const e = elde(k, 2, p); if (e) { if (!us.has(p)) yeni.push(p); us.set(p, (us.get(p) || 0) + e); } }
+    const satir = [...us.entries()].map(([p, e]) => (yeni.includes(p) ? "<span class=iyi>" + p + sup(e) + "</span>" : p + sup(e))).join(" · ");
+    kutu.innerHTML = "<b>row " + k + "</b> · fold: " + k + " = " + Math.floor(k / 2) + " + " + Math.ceil(k / 2) + " · central coefficient C(" + k + ", " + Math.floor(k / 2) + ")" + (yeni.length ? " · <span class=iyi>new prime: " + yeni.join(", ") + " (with exactly 1)</span>" : "") + "<br>{" + k + "," + y + "} = " + (satir || "1") + "<br><span class=gri>press again to stop</span>";
+    k++; oyn_son = { y, k, us };
+  }, hiz);
+}
+// Çapa: en son açılan çekirdek saklanır. Aynı alt uçla daha büyük bir x istenirse çapadan devam edilir:
+// çekirdek{x,y} = çekirdek{çapa,y} × (çapa + 1'den x'e satırlar). Satırlar tek tek, elde sayılarak eklenir.
+let capa = null;
+function fx() { notasyon();
+  const n = Math.min(2000000, Math.max(1, +document.getElementById("fx_n").value | 0)), y = Math.max(0, Math.min(n, +document.getElementById("fx_y").value | 0));
+  const t0 = performance.now(); let us, nasil;
+  if (capa && capa.y === y && capa.n <= n) {
+    us = new Map(capa.us); const P = asallar(Math.max(2, n));
+    for (let k = capa.n + 1; k <= n; k++) for (const p of P) { if (p > k) break; const e = elde(k, 2, p); if (e) us.set(p, (us.get(p) || 0) + e); }
+    nasil = capa.n === n ? "anchor {" + n + "," + y + "}, same" : "anchor {" + capa.n + "," + y + "} + rows " + say(capa.n + 1) + " … " + say(n) + " (continued row by row)";
+  } else {
+    us = new Map(); const P = asallar(Math.max(2, n));
+    for (let k = Math.max(1, y); k <= n; k++) for (const p of P) { if (p > k) break; const e = elde(k, 2, p); if (e) us.set(p, (us.get(p) || 0) + e); }
+    nasil = "rows " + Math.max(1, y) + " … " + say(n) + ", row by row";
+  }
+  capa = { n, y, us };
+  const c = [...us.entries()].sort((a, b) => a[0] - b[0]);
+  const ok = c.every(([p, e]) => BigInt(e) === Ek(n, p) - Ek(y - 1, p));
+  const sure = ((performance.now() - t0) / 1000).toFixed(2);
+  document.getElementById("fx_cek").innerHTML = "<b>core{" + n + "," + y + "}</b> = " + c.map(([p, e]) => p + sup(e)).join(" · ") +
+    "<br><span class=gri>" + say(c.length) + " distinct primes; the number has about " + say(Math.round(c.reduce((s, [p, e]) => s + e * Math.log10(p), 0)) + 1) + " digits. " +
+    "How it was opened: " + nasil + ", " + sure + " s. Check with the closed sum: " + (ok ? "same" : "DIFFERENT") + ". For p ≥ 5, up to row 3p the exponent of p is exactly p (for example 11¹¹ in core{33,0}).</span>";
+  const t = takip(Math.min(n, 120)); fx_son = [n, y]; document.getElementById("fx_tak").innerHTML = t.map(([k, p]) => p ? "<span class=iyi>" + k + "</span>" : "<span class=gri>" + k + "</span>").join(" ") + "<br><span class=gri>bold: a new prime appeared for the first time at that step (k is prime); grey: no new prime (k is a copy)</span>";
+}
+function kd() { const p = +document.getElementById("fx_p").value | 0, k = +document.getElementById("fx_k").value | 0; const L = kadran(p, k); document.getElementById("fx_kad").innerHTML = (asallar(p).includes(p) ? "" : "<span class=kotu>p is not prime; the dials still walk with the primes up to " + p + ".</span><br>") + "after " + p + ": <b>" + L.join(", ") + "</b>"; }
+function bd() {
+  const b = Math.max(2, Math.min(70, +document.getElementById("bd_b").value | 0)); const nb = bowdraw(b); const N = Math.min(2500000, Math.max(nb + 2 * b * b, Math.floor(1.25 * nb)));
+  const r = ok(2, b, 1, N); ciz("bd_c", r.d, r.n0, b % 2 ? 2 * b * b : 0);
+  const v = asallik(b); const sev = []; for (let i = 1; b ** i <= 2 * nb; i++) { const P = b ** i; let s = 0; for (let k = 1; k <= nb; k++) { const t = k % (2 * P); s += Math.floor(t / P) - Math.max(0, t + 2 - 2 * P); } sev.push([i, s / nb]); }
+  document.getElementById("bd_s").innerHTML = "Arrow (counted): <b>" + say(r.n0) + "</b> · formula: <b>" + say(nb) + "</b> " + (r.n0 === nb ? "<span class=iyi>same</span>" : "<span class=kotu>different</span>") + " · equality rows: " + r.coz.length +
+   "<br>Number of b in the product at the arrow: V = " + say(v.V) + " · rows: " + say(nb) + " ⇒ " + (v.asal ? "<span class=iyi>" + b + " is prime: the carries stop exactly at the arrow</span>" : "<span class=kotu>" + b + " is a copy: the carries go past the arrow (" + carpanlar(b).map(([q, e]) => q + (e > 1 ? sup(e) : "")).join("·") + ")</span>") +
+   "<br>Growth, level by level (per row up to the arrow): " + sev.map(([i, x]) => "level " + i + ": " + x.toFixed(4)).join(" · ") + "<br><span class=gri>Each full level gives a half per row (½·(1 − b⁻ⁱ), Theorem 7). Two halves make one: the arrow, where the carries catch up with the rows, is near b³. Total " + sev.reduce((s, x) => s + x[1], 0).toFixed(4) + ".</span>";
+  if (b % 2) { const V2 = 2 * b * b; let s = "<table><tr><th>beat</th><th>n</th><th>d(n)</th><th>change from previous beat</th></tr>"; let on = null; for (let i = 0; i * V2 <= Math.min(N, b ** 3); i++) { const n = i * V2, x = r.d[n]; s += "<tr><td>" + i + "</td><td>" + say(n) + "</td><td>" + say(x) + "</td><td>" + (on == null ? "" : (x - on === -(b + 1) ? "<span class=iyi>" + (x - on) + "</span>" : x - on)) + "</td></tr>"; on = x; } document.getElementById("bd_r").innerHTML = s + "</table><span class=gri>Theorem 2: each beat is exactly b + 1 = " + (b + 1) + " lower (up to b³).</span>"; }
+  else document.getElementById("bd_r").innerHTML = "<span class=gri>The rhythm table is for odd bases.</span>";
+}
+function gf() {
+  const m = Math.max(2, +document.getElementById("gf_m").value | 0), b = Math.max(2, +document.getElementById("gf_b").value | 0), a = Math.max(1, +document.getElementById("gf_a").value | 0);
+  const e = esik(m, b, a); const N = Math.min(3000000, Math.floor(1.6 * e.tahmin) + 50); const r = ok(m, b, a, N); ciz("gf_c", r.d, r.n0, 0);
+  document.getElementById("gf_s").innerHTML = "2a = " + 2 * a + " = (m − 1)·q + r = " + (m - 1) + "·" + e.q + " + " + e.r + " ⇒ arrow ≈ (r + 1)·b^(q+1) = " + (e.r + 1) + "·" + b + sup(e.q + 1) + " = <b>" + say(e.tahmin) + "</b>" +
+   "<br>Arrow found by the loop: <b>" + (r.n0 > 0 ? say(r.n0) + "</b> · ratio " + (r.n0 / e.tahmin).toFixed(4) : "none in this range</b> (" + say(N) + " rows counted)") + " · equality rows: " + (r.coz.length ? r.coz.slice(0, 12).map(say).join(", ") + (r.coz.length > 12 ? " …" : "") : "none") +
+   "<br><span class=gri>Theorem 24: for large enough b the ratio tends to 1; the deviation shrinks like 1/b. For small b and deep universes the ratio can be far from 1. At most 3 million rows are counted.</span>";
+}
+
+function sy() {
+  const N = Math.max(10, Math.min(100000, +document.getElementById("sy_n").value | 0)), m = Math.max(2, +document.getElementById("sy_m").value | 0), p0 = Math.max(1, +document.getElementById("sy_p").value | 0);
+  const M = Math.max(N, Math.min(200000, 2 * p0 + 100)); const I = ilkler(M, m);
+  const c = document.getElementById("sy_c"), g = c.getContext("2d"), W = c.width, H = c.height; g.clearRect(0, 0, W, H);
+  const X = b => 70 + (W - 100) * b / N, Y = v => H - 50 - (H - 90) * v / N;
+  g.strokeStyle = "#bdbab2"; g.lineWidth = 2; g.beginPath(); g.moveTo(X(0), Y(0)); g.lineTo(X(N), Y(N)); g.stroke();
+  let S = 0; const sayc = []; const bozan = [];
+  for (let b = 2; b <= N; b++) { const deg = I[b] === b && !(m === 2 && b === 4); if (deg) S++; sayc.push([b, S]); const r = (deg ? 7 : 4) * (N > 2000 ? 0.5 : 1); g.beginPath(); g.arc(X(b), Y(I[b]), r, 0, 7); if (deg) { g.fillStyle = "#111"; g.fill(); } else { g.strokeStyle = "#8a877f"; g.lineWidth = 1.5; g.stroke(); } }
+  g.strokeStyle = "#6b6b6b"; g.lineWidth = 3; g.beginPath(); sayc.forEach(([b, s], i) => { const yy = Y(s * N / Math.max(1, S)); if (i === 0) g.moveTo(X(b), yy); else g.lineTo(X(b), yy); }); g.stroke();
+  g.fillStyle = "#6b6b6b"; g.font = "26px Georgia, serif"; g.fillText("b →", W - 90, H - 12); g.fillText("first(b) ↑", 8, 30); g.fillStyle = "#111"; g.fillText("● touches the diagonal: prime (first(b) = b)", 90, 40); g.fillStyle = "#6b6b6b"; g.fillText("○ copy (first(b) < b)", 90, 74); g.fillText("line: counter (number of touches, scaled)", 90, 108);
+  let sonraki = null; for (let b = p0 + 1; b <= M; b++) if (I[b] === b && !(m === 2 && b === 4)) { sonraki = b; break; }
+  let tek = null; if (p0 >= 4) { const chi = n => (I[n] === n && !(m === 2 && n === 4)) ? 1 : 0; let S2 = 0; for (let j = p0 + 1; j <= 2 * p0 - 1; j++) { let pr = 1; for (let n = p0 + 1; n <= j; n++) { pr *= 1 - chi(n); if (!pr) break; } if (!pr) break; S2 += pr; } tek = [S2, p0 + 1 + S2]; }
+  const P = new Set(asallar(N)); for (let b = 2; b <= N; b++) if (P.has(b) !== (I[b] === b)) bozan.push(b);
+  document.getElementById("sy_s").innerHTML = "Counter from 2 to " + say(N) + ": <b>" + say(S) + "</b> (number of primes: " + say(P.size) + ")" +
+    (bozan.length ? " · not matching primality: " + bozan.join(", ") + (m === 2 && bozan.join() === "4" ? " <span class=gri>(the only exception when folding in two: 4)</span>" : "") : " · <span class=iyi>all prime</span>") +
+    "<br>First touch of the counter after " + say(p0) + ": <b>" + (sonraki ? say(sonraki) : "none in this range") + "</b>" + (sonraki ? " (exactly 1 appears there)" : "") + (tek ? "<br>With the one-line formula: next(" + say(p0) + ") = " + say(p0) + " + 1 + " + tek[0] + " = <b>" + say(tek[1]) + "</b> <span class=gri>(Σ_{j=x+1}^{2x−1} Π_{n=x+1}^{j} (1 − χ(n)), χ(n) = 1 ⇔ n does not divide core{n − 1, 0}; the sum is the number of copies in between)</span>" : "") +
+    "<br><span class=gri>Dual: the arrow (the carries catch up with the rows, E = a·n) is the end of a prime, near b³; the first appearance (E = 1) is its beginning, exactly at b. Both come from the same formula: one with a proportional threshold, the other with a constant one.</span>";
+}
+document.getElementById("nf_t").textContent = "THE SINGLE FORMULA\nJames Augustus \u00b7 ORCID 0009-0002-7286-7730 \u00b7 November 2026\n\nUnknowns\n  m  number of folds (into how many parts the number is folded)\n  b  base\n  a  threshold (how many carries per row must be reached; for a prime power, the power)\n  n  row\n\nFolding\n  Folding is the operation of folding the dual back onto the first increment.\n  A half is the duality that forms when increment accumulates on increment; it is a fold.\n  The m-fold of k: k = k\u2080 + k\u2081 + \u2026 + k_(m\u22121),  k_j = \u230a(k + j)/m\u230b.\n\nTHE SINGLE FORMULA\n\n  E(n) = \u03a3_{k=1..n} \u03a3_{i\u22651} ( \u230ak/b^i\u230b \u2212 \u03a3_{j=0..m\u22121} \u230ak_j/b^i\u230b )          carries spilled while the folds join\n\n  n\u2080(m, b, a) = the smallest n such that E(n) \u2265 a\u00b7n                         arrow: the row where the carries reach the threshold\n\n  2a = (m \u2212 1)\u00b7q + r  \u21d2  n\u2080 = (r + 1)\u00b7b^(q+1)\u00b7(1 + O(m\u00b2/b))                 threshold law (Theorem 24)\n\nAs a loop\n  E = 0\n  for k = 1, 2, 3, \u2026:\n      fold k into m parts, add the parts in base b, count the spilled carries: e\n      E = E + e\n      if E \u2265 a\u00b7k: stop; k is the place of the arrow\n\nAs a sum (integral)\n  E(n) \u2248 n\u00b7(m \u2212 1)/2\u00b7\u03a3_{i\u2264q} (1 \u2212 b^(\u2212i))  +  b^(q+1)\u00b7\u222b\u2080^(n/b^(q+1)) \u230at\u230b dt\n  The lower q levels give (m \u2212 1)/2 per row; level q + 1 makes up the remaining r/2.\n  \u222b\u2080^C \u230at\u230b dt first reaches (r/2)\u00b7C at C = r + 1: the arrow is at (r + 1)\u00b7b^(q+1).\n\nSpecial cases of this one formula\n  m = 2, a = 1, b a prime p    n\u2080 = p\u00b3 + (4p\u00b2 + (3 + \u03b5)p + 3\u03b5 \u2212 17)/6,  \u03b5 = p mod 3      Bow Draw (Theorem 1)\n  m = 2, a = 1, every b        b is prime \u21d4 at the arrow the carries equal the rows exactly  primality (Theorem 3)\n  m = 2, a \u2265 1                 n\u2080 \u2248 b^(2a+1)                                                prime powers (Theorems 12-23)\n  m = 3                        n\u2080 \u2248 b^(a+1)                                                 folding in three (Theorem 8)\n  m \u2265 4, a = 1                 n\u2080 = 3b \u2212 2                                                  four or more folds (Theorem 9)\n  b \u2261 3 (mod 6), m = 2         n\u2080 = b^(2a+1) + (2/3)(b^(2a) + \u2026 + b) \u2212 2  (exact)            Theorem 22\n\nDUAL: EXACTLY 1 AT EACH PRIME\n  The same E(n), with a constant threshold: first(b) = the smallest n such that the number of b in the product \u2265 1.\n  b is prime \u21d4 first(b) = b; exactly 1 appears there. A copy always appears before its own row: first(b) < b.\n  This holds in every fold universe (every m \u2265 2); when folding in two the only exception is 4.\n  Counter S(k) = how many b \u2264 k have first(b) = b: it goes up by exactly 1 at each touch of the diagonal; the next touch is the next prime.\n  The arrow (E = a\u00b7n, proportional threshold) is the end of a prime, at b^(q+1); the first appearance (E = 1, constant threshold) is its beginning, exactly at b.\n  The beginning and the end of a prime are two thresholds of the same formula: touching itself and catching up with itself.\n\nTHE NEXT PRIME, IN ONE LINE\n  \u03c7(n) = 1  if n does not divide core{n \u2212 1, 0},  otherwise 0              (n \u2265 5)\n  next(x) = x + 1 + \u03a3_{j = x+1}^{2x\u22121}  \u03a0_{n = x+1}^{j} (1 \u2212 \u03c7(n))          (x \u2265 4)\n  The product is 1 up to the first prime after x, then 0; the sum is the number of copies in between. The prime counter is a gear that turns forever.\n  The upper limit comes from Bertrand's postulate (Bertrand 1845, proved by Chebyshev 1852); the correctness of \u03c7 is related to the lemma of Wilson's theorem.\n\nThe prime itself\n  When the count meets itself, a new one is born: k is prime \u21d4 at step k a prime appears that never appeared before.\n  The next prime is found exactly, without division, with dials (Theorems 5, 6).\n  A prime is not a thing; it is the place the copies leave. God does not play dice.\n";
+fx(); kd();
+</script></body></html>

@@ -1,0 +1,54 @@
+# Primes: the place the copies leave
+
+James Augustus · ORCID [0009-0002-7286-7730](https://orcid.org/0009-0002-7286-7730) · November 2026 · [doi:10.5281/zenodo.24597090](https://doi.org/10.5281/zenodo.24597090)
+
+Primes found directly by folding numbers and counting the carries that spill over. Every prime has an arrow, the path to it is the same rhythm for every prime, a prime is born at its own row with exactly 1, and one formula connects every universe of folding.
+
+This work builds on my published paper: J. Augustus, "Bow Draw", version 1.0 (2026), doi:10.5281/zenodo.24451375.
+
+Türkçe: [`tr/`](tr/)
+
+## Start here
+
+| file | what |
+|---|---|
+| [`PRIMES_WHERE_THE_COPIES_LEAVE.pdf`](PRIMES_WHERE_THE_COPIES_LEAVE.pdf) | the thesis |
+| [`pdf/NEXT_PRIME_FORMULA.pdf`](pdf/NEXT_PRIME_FORMULA.pdf) | the formula for the next prime |
+| [`programs/FACTORX_MINI.html`](programs/FACTORX_MINI.html) | the mini program, open it in a browser |
+
+## Contents
+
+| file or folder | what |
+|---|---|
+| `PRIMES_WHERE_THE_COPIES_LEAVE.pdf`, `.md` | the thesis |
+| `pdf/` | the other documents as PDF: the formula for the next prime, the proof summary, the test results |
+| `md/` | the same documents as Markdown, with the manifesto and the single formula |
+| `programs/FACTORX_MINI.html` | the mini program (FactorX notation, Bow Draw, general formula, counter, single formula) |
+| `programs/hesap.js` | the calculation core of the mini program (runs in a browser and in Node) |
+| `programs/proof/` | programs behind the computer-assisted proofs |
+| `tests/` | every test program with its raw output (see [`tests/TESTS.md`](tests/TESTS.md)) |
+| `figures/` | the figures of the thesis |
+| `tr/` | the same repository in Turkish (without the tests) |
+
+## Running the proof programs
+
+Python 3 (numpy for some checks). Each folder can be run on its own:
+
+| program | checks |
+|---|---|
+| `programs/proof/genel_kuvvet/genel.py` | exact computation for every odd base and every power (used by the others) |
+| `programs/proof/simge/simge.py A` | the whole-class exact computation for power A (Theorem 23). `birlestir.py A` merges and checks inheritance |
+| `programs/proof/genel_kuvvet/genel_sertifika.py A` | polynomial certificates for cubes and fourth powers (needs the class table `sinif_aA.json`) |
+| `programs/proof/pencere_kuvvet/kareler_sertifika.py` | certificates for the arrow of a prime square (Theorem 13) |
+| `programs/proof/genel_formul/kanit_adim.py` | every step of the threshold law (Theorem 24) |
+| `programs/proof/gpu/gpu_pencere.c` | direct counting on a GPU (Vulkan): `glslc -O --target-env=vulkan1.2 pencere.comp -o pencere.spv && gcc -O2 gpu_pencere.c -lvulkan -o gpu_pencere` |
+
+Program comments and outputs are in Turkish.
+
+## License
+
+Programs: MIT License (see `LICENSE`). Copyright (c) 2026 James Augustus.
+
+## Status
+
+The whole-class computation is complete for a ≤ 5. The sixth power (a = 6) is in the test stage: 85 of 90 parts are done, and its results will be added here when the run ends. The proofs have not yet been read by an independent reader. These results were not found in the sources I read. They may be known. If earlier sources are shown to me, I will be glad to add them.
