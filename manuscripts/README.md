@@ -17,11 +17,15 @@
  |  LICENSE    CC BY 4.0  (use it, keep the name)             |
  '-----------------------------------------------------------'
 
+ [ READ FIRST ]
+   the notation is explained right below.
+
  [ NOTES ]
    these are the raw pages. no polish, no filter.
    the thesis is the finished release. this is the workshop.
-   every page has a .md twin with formulas and numbers typed out.
-   if the twin and the photo disagree, the photo wins.
+   every page is shown below with its text typed out.
+   if the text and the photo disagree, the photo wins.
+
 
  [ WHAT TO LOOK FOR ]
    carries of the central binomials. arrows. copies.
