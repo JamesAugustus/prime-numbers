@@ -12,20 +12,16 @@
  .-----------------------------------------------------------.
  |  RELEASE    handwritten working notes                      |
  |  SUPPLIER   James Augustus  [ORCID 0009-0002-7286-7730]    |
- |  TYPE       notebook pages, photo + text twin              |
+ |  TYPE       notebook pages, photos                         |
  |  STATUS     work in progress. we will optimize.            |
  |  LICENSE    CC BY 4.0  (use it, keep the name)             |
  '-----------------------------------------------------------'
 
- [ READ FIRST ]
-   the notation is explained right below.
-
  [ NOTES ]
    these are the raw pages. no polish, no filter.
    the thesis is the finished release. this is the workshop.
-   every page is shown below with its text typed out.
-   if the text and the photo disagree, the photo wins.
-
+   the photos are the pages, as they are.
+   they show how i got here.
 
  [ WHAT TO LOOK FOR ]
    carries of the central binomials. arrows. copies.
@@ -60,7 +56,7 @@
  .-----------------------------------------------------------.
  |  SÜRÜM      elle yazılmış çalışma notları                  |
  |  YAZAR      James Augustus  [ORCID 0009-0002-7286-7730]    |
- |  TÜR        defter sayfaları, fotoğraf + metin eşi         |
+ |  TÜR        defter sayfaları, fotoğraflar                  |
  |  DURUM      çalışma sürüyor. optimize edeceğiz.            |
  |  LİSANS     CC BY 4.0  (kullan, adı an)                    |
  '-----------------------------------------------------------'
@@ -68,8 +64,8 @@
  [ NOTLAR ]
    bunlar ham sayfalar. cila yok, süzgeç yok.
    tez bitmiş sürüm. burası atölye.
-   her sayfanın bir .md eşi var. formüller ve sayılar yazılı.
-   metin eşi ile fotoğraf ayrışırsa fotoğraf geçerlidir.
+   fotoğraflar sayfaların kendisi, oldukları gibi.
+   buraya nasıl geldiğimi gösteriyorlar.
 
  [ NEYE BAKMALI ]
    merkez binomların eldeleri. oklar. kopyalar.
