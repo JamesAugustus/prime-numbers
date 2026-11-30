@@ -15,9 +15,18 @@ Let the gears be all primes G with G² ≤ k. For odd k ≥ 3, the gate is open 
 **T2. The chain feeds itself.** PROOF (uses Bertrand, CLASSICAL)
 The next candidate after y_n is below 2y_n, so every gear it needs (G ≤ √k ≤ y_n) has already been found by the chain. No outside primality information is used.
 
-**T3. Plateau formula.** PROOF
+**T3. Next prime, gear form.** PROOF
+For an odd prime p, with Gate(k) = 1 when some gear is at zero at k (k is a copy) and 0 when the gate is open,
+next(p) = p + 2 + 2 · Σ_(m=1)^(p − 2) Π_(j=1)^(m) Gate(p + 2j).
+The product stays 1 over the copies after p and turns 0 at the next prime, so the sum counts the odd copies in between. Checked for every odd prime below 10⁶.
+The same in state form (plateau):
 z_(n+1) = 1 + Σ_(m=1)^(x_n − 1) Π_(j=1)^(m) Gate(x_n + 2j + 1),  x_(n+1) = x_n + 2 z_(n+1),  y_(n+1) = 11_(x_(n+1)).
 z_(n+1) is half the gap between consecutive primes.
+
+**T3b. Next prime, core form.** PROOF (thesis, Theorem 25. CLASSICAL counterpart Wilson)
+χ(n) = 1 if n does not divide core{n − 1, 0}, otherwise 0. core{n, 0} = Π_(k=1)^(n) C(k, ⌊k/2⌋).
+next(x) = x + 1 + Σ_(j=x+1)^(2x − 1) Π_(n=x+1)^(j) (1 − χ(n))   (x ≥ 4).
+A prime is absent from the core before it and enters at its own row with exactly 1. T3 has the same shape. It replaces χ (divisibility of a very large product) with the gate (ring counters that only add), and steps over odd numbers only, so it has half the terms.
 
 **T4. Direct index.** CLASSICAL (Willans family, gate from gears instead of Wilson)
 y_n = 1 + Σ_(k ≥ 1) 1( Σ_(i=2)^(k) (1 − Gate(i)) < n ).
@@ -71,9 +80,18 @@ Dişliler G² ≤ k olan bütün asallar olsun. Tek k ≥ 3 için kapı (hiçbir
 **T2. Zincir kendini besler.** PROOF (Bertrand kullanılır, CLASSICAL)
 y_n'den sonraki aday 2y_n'nin altındadır, bu yüzden gereken her dişliyi (G ≤ √k ≤ y_n) zincir zaten bulmuştur. Dışarıdan asallık bilgisi kullanılmaz.
 
-**T3. Plato formülü.** PROOF
+**T3. Sonraki asal, dişli biçimi.** PROOF
+Tek asal p için, Gate(k) = 1 (k'da bir dişli sıfırda, k bir kopya) ve kapı açıkken 0 olmak üzere
+sonraki(p) = p + 2 + 2 · Σ_(m=1)^(p − 2) Π_(j=1)^(m) Gate(p + 2j).
+Çarpım p'den sonraki kopyalar boyunca 1 kalır, sonraki asalda 0 olur. Toplam aradaki tek kopyaları sayar. 10⁶'nın altındaki her tek asal için sınandı.
+Aynısı durum biçiminde (plato):
 z_(n+1) = 1 + Σ_(m=1)^(x_n − 1) Π_(j=1)^(m) Gate(x_n + 2j + 1),  x_(n+1) = x_n + 2 z_(n+1),  y_(n+1) = 11_(x_(n+1)).
 z_(n+1), ardışık iki asal arasındaki boşluğun yarısıdır.
+
+**T3b. Sonraki asal, çekirdek biçimi.** PROOF (tez, Teorem 25. Klasik karşılığı Wilson)
+χ(n) = 1 eğer n, çekirdek{n − 1, 0}'ı bölmüyorsa, yoksa 0. çekirdek{n, 0} = Π_(k=1)^(n) C(k, ⌊k/2⌋).
+sonraki(x) = x + 1 + Σ_(j=x+1)^(2x − 1) Π_(n=x+1)^(j) (1 − χ(n))   (x ≥ 4).
+Asal kendinden önceki çekirdekte yoktur ve kendi satırında tam 1 ile girer. T3 aynı biçimdedir. χ'nin (çok büyük bir çarpımın bölünmesi) yerine kapıyı (yalnız toplayan halka sayaçları) koyar ve yalnız tek sayılar üstünde adım atar, yani terim sayısı yarıdır.
 
 **T4. Doğrudan sıra.** CLASSICAL (Willans ailesi, kapı Wilson yerine dişlilerden)
 y_n = 1 + Σ_(k ≥ 1) 1( Σ_(i=2)^(k) (1 − Gate(i)) < n ).
