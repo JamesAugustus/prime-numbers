@@ -6,6 +6,8 @@ Primes found directly by folding numbers and counting the carries that spill ove
 
 This work builds on my published paper: J. Augustus, "Bow Draw", version 1.0 (2026), doi:10.5281/zenodo.24451375.
 
+The theorems and the formulas alone, with every term explained, are in [prime-theorems](https://github.com/JamesAugustus/prime-theorems).
+
 Türkçe: [`tr/`](tr/)
 
 ## Start here
@@ -28,6 +30,8 @@ Türkçe: [`tr/`](tr/)
 | `programs/proof/` | programs behind the computer-assisted proofs |
 | `tests/` | every test program with its raw output (see [`tests/TESTS.md`](tests/TESTS.md)) |
 | `figures/` | the figures of the thesis |
+| `figures/cards/` | the formula cards, nine cards in English and in Turkish |
+| `manuscripts/` | handwritten working pages with their notation, and the theorems that came out of them |
 | `tr/` | the same repository in Turkish (without the tests) |
 
 ## Running the proof programs
@@ -49,6 +53,8 @@ Program comments and outputs are in Turkish.
 ## License
 
 Programs: MIT License (see `LICENSE`). Copyright (c) 2026 James Augustus.
+
+Handwritten pages, theorems and formula cards (`manuscripts/`, `figures/cards/`) are under the Creative Commons Attribution 4.0 International License. Use them, keep the name.
 
 ## Status
 
