@@ -2,7 +2,7 @@
 
 James Augustus · ORCID [0009-0002-7286-7730](https://orcid.org/0009-0002-7286-7730) · December 2026
 
-Nine cards, each in English and in Turkish, 3200 × 1800. Each card shows one formula and says what its terms do. The formulas with their proofs and checks are in [prime-theorems](https://github.com/JamesAugustus/prime-theorems).
+Eleven cards, each in English and in Turkish, 3200 × 1800. Each card shows one formula and says what its terms do. The formulas with their proofs and checks are in [prime-theorems](https://github.com/JamesAugustus/prime-theorems).
 
 | folder | what |
 |---|---|

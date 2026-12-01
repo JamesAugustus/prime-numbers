@@ -40,6 +40,14 @@ Her başlığın yanındaki sayı, [prime-theorems](https://github.com/JamesAugu
 
 ![Bir sayıdan sonraki asalın formülü](09_cekirdek_bicimi.png)
 
+## Sayaçlarla n'inci asal (Dişlilerle asal saymak çalışmasından, kendi yöntemim)
+
+![Sayaçlarla n'inci asal](10_sayaclarla_n_asal.png)
+
+## Sayımın sayımı, bilinen kestirme (Dişlilerle asal saymak çalışmasından, kıyas için bilinen yöntem)
+
+![Sayımın sayımı, bilinen kestirme](11_sayimin_sayimi.png)
+
 ## Lisans
 
 Kartlar Creative Commons Atıf 4.0 Uluslararası lisansı altındadır. Kullan, adı koru. Telif (c) 2026 James Augustus.

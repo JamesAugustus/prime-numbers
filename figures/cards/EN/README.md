@@ -40,6 +40,14 @@ The number after each title is the formula number in [prime-theorems](https://gi
 
 ![The formula for the next prime](09_core_form.png)
 
+## The n-th prime with counters (from Counting primes with gears, my own method)
+
+![The n-th prime with counters](10_nth_prime_with_counters.png)
+
+## Counting the counting, the known shortcut (from Counting primes with gears, the known method for comparison)
+
+![Counting the counting, the known shortcut](11_counting_the_counting.png)
+
 ## License
 
 The cards are under the Creative Commons Attribution 4.0 International License. Use them, keep the name. Copyright (c) 2026 James Augustus.
