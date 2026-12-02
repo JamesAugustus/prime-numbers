@@ -4,6 +4,12 @@ James Augustus · ORCID [0009-0002-7286-7730](https://orcid.org/0009-0002-7286-7
 
 The number after each title is the formula number in [prime-theorems](https://github.com/JamesAugustus/prime-theorems/blob/main/FORMULAS.md). Türkçesi [`../TR/`](../TR/) içinde.
 
+## Bow Draw, the arrow of a base
+
+The result for every base b ≥ 2, with every symbol labelled. The base need not be a prime. The full text is in [bow-draw](https://github.com/JamesAugustus/bow-draw), version 1.0, not yet reviewed by others.
+
+![Bow Draw, the arrow of a base](01_bow_draw_labelled.png)
+
 ## Bow Draw, the arrow of a prime (28) (29) (30)
 
 ![Bow Draw, the arrow of a prime](01_bow_draw.png)
@@ -44,9 +50,13 @@ The number after each title is the formula number in [prime-theorems](https://gi
 
 ![The n-th prime with counters](10_nth_prime_with_counters.png)
 
+The programs and the measurements are in [prime-counting](https://github.com/JamesAugustus/prime-counting).
+
 ## Counting the counting, the known shortcut (from Counting primes with gears, the known method for comparison)
 
 ![Counting the counting, the known shortcut](11_counting_the_counting.png)
+
+The programs and the measurements are in [prime-counting](https://github.com/JamesAugustus/prime-counting).
 
 ## License
 

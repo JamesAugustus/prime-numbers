@@ -6,7 +6,7 @@ Primes found directly by folding numbers and counting the carries that spill ove
 
 This work builds on my published paper: J. Augustus, "Bow Draw", version 1.0 (2026), doi:10.5281/zenodo.24451375.
 
-The theorems and the formulas alone, with every term explained, are in [prime-theorems](https://github.com/JamesAugustus/prime-theorems).
+The theorems and the formulas alone, with every term explained, are in [prime-theorems](https://github.com/JamesAugustus/prime-theorems). The programs that count primes with gears, with my own method for the n-th prime, are in [prime-counting](https://github.com/JamesAugustus/prime-counting).
 
 Türkçe: [`tr/`](tr/)
 
@@ -30,7 +30,7 @@ Türkçe: [`tr/`](tr/)
 | `programs/proof/` | programs behind the computer-assisted proofs |
 | `tests/` | every test program with its raw output (see [`tests/TESTS.md`](tests/TESTS.md)) |
 | `figures/` | the figures of the thesis |
-| `figures/cards/` | the formula cards, nine cards in English and in Turkish |
+| `figures/cards/` | the formula cards, eleven cards in English and in Turkish, and a labelled Bow Draw card for every base |
 | `manuscripts/` | handwritten working pages with their notation, and the theorems that came out of them |
 | `tr/` | the same repository in Turkish (without the tests) |
 

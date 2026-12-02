@@ -4,6 +4,12 @@ James Augustus · ORCID [0009-0002-7286-7730](https://orcid.org/0009-0002-7286-7
 
 Her başlığın yanındaki sayı, [prime-theorems](https://github.com/JamesAugustus/prime-theorems/blob/main/FORMULLER.md) içindeki formül numarasıdır. English cards are in [`../EN/`](../EN/).
 
+## Bow Draw, bir tabanın oku
+
+Sonuç her b ≥ 2 tabanı için, her simge etiketli. Tabanın asal olması gerekmez. Tam metin [bow-draw](https://github.com/JamesAugustus/bow-draw) içinde, sürüm 1.0, henüz başkaları tarafından incelenmedi.
+
+![Bow Draw, bir tabanın oku](01_bow_draw_oklu.png)
+
 ## Bow Draw, bir asalın oku (28) (29) (30)
 
 ![Bow Draw, bir asalın oku](01_bow_draw.png)
@@ -44,9 +50,13 @@ Her başlığın yanındaki sayı, [prime-theorems](https://github.com/JamesAugu
 
 ![Sayaçlarla n'inci asal](10_sayaclarla_n_asal.png)
 
+Programlar ve ölçümler [prime-counting](https://github.com/JamesAugustus/prime-counting) içinde.
+
 ## Sayımın sayımı, bilinen kestirme (Dişlilerle asal saymak çalışmasından, kıyas için bilinen yöntem)
 
 ![Sayımın sayımı, bilinen kestirme](11_sayimin_sayimi.png)
+
+Programlar ve ölçümler [prime-counting](https://github.com/JamesAugustus/prime-counting) içinde.
 
 ## Lisans
 
