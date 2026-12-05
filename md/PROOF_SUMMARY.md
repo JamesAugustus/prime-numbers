@@ -198,7 +198,7 @@ Primes are found one by one and directly. Every prime has an arrow and its posit
 
 The same method works for every number of folds and for all powers of primes. All universes are connected to each other by a single loop and a single threshold law. When the power increases by one, everything shifts by two digits. In bases that are multiples of 3 the whole formula is a single line.
 
-In this language the Riemann hypothesis takes a simple form: the deviation exponent ½ becomes 1/6 (Theorem 10). This is a translation, not a proof. The equivalence does not depend on whether the hypothesis is true. I cite Levent Alpöge's work. It does not feel impressive to me because in this language it looks natural. One half is not a number. It is the duality that forms when as much increase as the increase itself has accumulated. I call the operation of folding the dual and arriving at the first increase count folding.
+In this language the Riemann hypothesis takes a simple form: the deviation exponent ½ becomes 1/6 (Theorem 10). This is a translation, not a proof. The equivalence does not depend on whether the hypothesis is true. Proving the Riemann hypothesis is not my aim. In this language it looks natural to me, as it seemed very likely to Riemann in 1859. In 2026 Levent Alpöge announced a proof of it in Lean, and I cite his work. One half is not a number. It is the duality that forms when as much increase as the increase itself has accumulated. I call the operation of folding the dual and arriving at the first increase count folding.
 
 To be treated in separate universes:
 

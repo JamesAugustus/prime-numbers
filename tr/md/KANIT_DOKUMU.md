@@ -198,7 +198,7 @@ Asallar tek tek ve doğrudan bulunur. Her asalın bir oku vardır ve yeri kapal�
 
 Aynı yöntem bütün katlama sayılarında ve asalların bütün kuvvetlerinde işler. Bütün evrenler tek bir döngü ve tek bir eşik yasasıyla birbirine bağlıdır. Kuvvet bir artınca her şey iki hane kayar, 3'ün katı tabanlarda bütün formül tek satırdır.
 
-Bu dilde Riemann hipotezi basit bir biçim alır: sapma üssü ½, 1/6 olur (Teorem 10). Bu bir çeviridir, kanıt değildir. Denklik, hipotezin doğru olup olmamasına bağlı değildir. Levent Alpöge'nin çalışmasına atıf yapıyorum. Bana etkileyici gelmemesinin sebebi, bu dilde doğal görünmesidir. Yarım bir sayı değildir. Artış kadar artış biriktiğinde oluşan dualliktir. Duali katlayıp ilk artış sayısına gelme işlemine katlama diyoruz.
+Bu dilde Riemann hipotezi basit bir biçim alır: sapma üssü ½, 1/6 olur (Teorem 10). Bu bir çeviridir, kanıt değildir. Denklik, hipotezin doğru olup olmamasına bağlı değildir. Riemann hipotezini kanıtlamak amacım değil. Bu dilde bana doğal görünüyor, 1859'da Riemann'a da çok olası görünmüştü. Levent Alpöge 2026'da bir kanıtını Lean dilinde duyurdu, çalışmasına atıf yapıyorum. Yarım bir sayı değildir. Artış kadar artış biriktiğinde oluşan dualliktir. Duali katlayıp ilk artış sayısına gelme işlemine katlama diyoruz.
 
 Ayrı evrenlerde ele alınacaklar:
 
