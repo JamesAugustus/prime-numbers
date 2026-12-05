@@ -1,6 +1,6 @@
 # Asallar: kopyaların bıraktığı yer
 
-James Augustus · ORCID [0009-0002-7286-7730](https://orcid.org/0009-0002-7286-7730) · Kasım 2026 · version 1.1 · [doi:10.5281/zenodo.24637346](https://doi.org/10.5281/zenodo.24637346)
+James Augustus · ORCID [0009-0002-7286-7730](https://orcid.org/0009-0002-7286-7730) · Aralık 2026 · version 1.2 · [doi:10.5281/zenodo.24874821](https://doi.org/10.5281/zenodo.24874821)
 
 Asallar, sayıyı katlayıp taşan eldeleri sayarak doğrudan bulunur. Her asalın bir oku vardır, oka giden yol her asalda aynı ritimdir, bir asal kendi satırında tam 1 ile doğar ve bütün katlama evrenlerini tek bir formül bağlar.
 

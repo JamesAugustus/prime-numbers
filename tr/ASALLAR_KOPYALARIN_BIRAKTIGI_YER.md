@@ -4,11 +4,11 @@ Bow Draw ve FactorX ile asalları doğrudan bulmak
 
 James Augustus · ORCID [0009-0002-7286-7730](https://orcid.org/0009-0002-7286-7730)
 
-Kasım 2026 · Tez, sürüm 1.1 · [doi:10.5281/zenodo.24637346](https://doi.org/10.5281/zenodo.24637346)
+Aralık 2026 · Tez, sürüm 1.2 · [doi:10.5281/zenodo.24874821](https://doi.org/10.5281/zenodo.24874821)
 
 Bağımsız çalışma. Henüz bağımsız biri tarafından okunmadı.
 
-Sürüm 1.1 (29 Kasım 2026): Teorem 23 ve kalıtım artık her a ≤ 6 kuvveti için kanıtlı (altıncı kuvvette 5 218 sınıf, açıkta kalan yok). Altıncı kuvvette çözümü olmayan sınıflar tam liste olarak verildi (30 sınıf). Sürüm 1.0: 27 Kasım 2026.
+Sürüm 1.2 (5 Aralık 2026): atıflar düzeltildi, metin düzenlendi. Hiçbir teorem ya da kanıt değişmedi. Sürüm 1.1 (29 Kasım 2026): Teorem 23 ve kalıtım artık her a ≤ 6 kuvveti için kanıtlı (altıncı kuvvette 5 218 sınıf, açıkta kalan yok). Altıncı kuvvette çözümü olmayan sınıflar tam liste olarak verildi (30 sınıf). Sürüm 1.0: 27 Kasım 2026.
 
 | etiket | anlamı |
 |---|---|

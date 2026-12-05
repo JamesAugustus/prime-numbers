@@ -4,11 +4,11 @@ Finding primes directly with Bow Draw and FactorX
 
 James Augustus · ORCID [0009-0002-7286-7730](https://orcid.org/0009-0002-7286-7730)
 
-November 2026 · Preprint, version 1.1 · [doi:10.5281/zenodo.24637346](https://doi.org/10.5281/zenodo.24637346)
+December 2026 · Preprint, version 1.2 · [doi:10.5281/zenodo.24874821](https://doi.org/10.5281/zenodo.24874821)
 
 Independent work. Not yet read by an independent reviewer.
 
-Version 1.1 (29 November 2026): Theorem 23 and the inheritance now hold for every power a ≤ 6 (5 218 classes in the sixth power, none unproved). The classes without a solution in the sixth power are listed completely (30 classes). Version 1.0: 27 November 2026.
+Version 1.2 (5 December 2026): citations corrected, text edited. No theorem or proof changed. Version 1.1 (29 November 2026): Theorem 23 and the inheritance now hold for every power a ≤ 6 (5 218 classes in the sixth power, none unproved). The classes without a solution in the sixth power are listed completely (30 classes). Version 1.0: 27 November 2026.
 
 | label | meaning |
 |---|---|

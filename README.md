@@ -1,6 +1,6 @@
 # Primes: the place the copies leave
 
-James Augustus · ORCID [0009-0002-7286-7730](https://orcid.org/0009-0002-7286-7730) · November 2026 · version 1.1 · [doi:10.5281/zenodo.24637346](https://doi.org/10.5281/zenodo.24637346)
+James Augustus · ORCID [0009-0002-7286-7730](https://orcid.org/0009-0002-7286-7730) · December 2026 · version 1.2 · [doi:10.5281/zenodo.24874821](https://doi.org/10.5281/zenodo.24874821)
 
 Primes found directly by folding numbers and counting the carries that spill over. Every prime has an arrow, the path to it is the same rhythm for every prime, a prime is born at its own row with exactly 1, and one formula connects every universe of folding.
 
